@@ -1,0 +1,2278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://example.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/about"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/about"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/about"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/about"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/about"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/about"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/about"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/artists</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/artists"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/artists"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/artists"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/artists"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/artists"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/artists"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/artists"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/artists"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/artists</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/artists"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/artists"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/artists"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/artists"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/artists"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/artists"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/artists"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/artists"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/artists</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/artists"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/artists"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/artists"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/artists"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/artists"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/artists"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/artists"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/artists"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/artists</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/artists"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/artists"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/artists"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/artists"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/artists"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/artists"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/artists"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/artists"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/artists</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/artists"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/artists"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/artists"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/artists"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/artists"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/artists"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/artists"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/artists"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/artists</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/artists"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/artists"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/artists"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/artists"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/artists"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/artists"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/artists"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/artists"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/artists</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/artists"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/artists"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/artists"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/artists"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/artists"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/artists"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/artists"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/artists"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/releases"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/releases"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/releases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/releases"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/releases"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/releases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/releases"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/releases"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/releases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/releases"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/releases"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/releases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/releases"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/releases"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/releases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/releases"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/releases"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/releases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/releases"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/releases"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/releases"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/partners"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/partners"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/partners"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/partners"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/partners"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/partners"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/partners"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/partners"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/partners"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/partners"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/partners"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/partners"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/partners"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/partners"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/partners"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/partners"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/partners"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/partners"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/partners"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/partners"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/partners"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/partners"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/partners"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/partners"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/partners"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/partners"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/partners"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/partners"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/partners"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/partners"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/partners"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/partners"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/partners"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/partners"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/partners"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/partners"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/partners"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/partners"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/partners"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/partners"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/partners"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/partners"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/apply</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/apply"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/apply"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/apply"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/apply"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/apply"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/apply"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/apply"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/apply</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/apply"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/apply"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/apply"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/apply"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/apply"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/apply"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/apply"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/apply</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/apply"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/apply"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/apply"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/apply"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/apply"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/apply"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/apply"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/apply</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/apply"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/apply"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/apply"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/apply"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/apply"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/apply"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/apply"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/apply</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/apply"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/apply"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/apply"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/apply"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/apply"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/apply"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/apply"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/apply</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/apply"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/apply"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/apply"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/apply"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/apply"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/apply"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/apply"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/apply</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/apply"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/apply"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/apply"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/apply"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/apply"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/apply"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/apply"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/faq"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/faq"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/faq"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/faq"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/faq"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/faq"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/faq"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/contact"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/contact"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/contact"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/contact"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/contact"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/contact"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/contact"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/music-distribution</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/music-distribution"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/music-distribution</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/music-distribution"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/music-distribution</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/music-distribution"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/music-distribution</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/music-distribution"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/music-distribution</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/music-distribution"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/music-distribution</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/music-distribution"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/music-distribution</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/music-distribution"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/music-distribution"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/label-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/label-services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/label-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/label-services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/label-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/label-services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/label-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/label-services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/label-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/label-services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/label-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/label-services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/label-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/label-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/label-services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/artist-development</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/artist-development"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/artist-development</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/artist-development"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/artist-development</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/artist-development"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/artist-development</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/artist-development"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/artist-development</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/artist-development"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/artist-development</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/artist-development"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/artist-development</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/artist-development"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/artist-development"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/rights-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/rights-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/rights-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/rights-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/rights-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/rights-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/rights-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/rights-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/rights-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/rights-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/rights-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/rights-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/rights-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/rights-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/rights-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/youtube-content-id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/youtube-content-id"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/youtube-content-id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/youtube-content-id"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/youtube-content-id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/youtube-content-id"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/youtube-content-id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/youtube-content-id"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/youtube-content-id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/youtube-content-id"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/youtube-content-id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/youtube-content-id"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/youtube-content-id</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/youtube-content-id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/youtube-content-id"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/catalog-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/catalog-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/catalog-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/catalog-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/catalog-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/catalog-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/catalog-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-management"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-management"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/catalog-transfer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-transfer"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/catalog-transfer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-transfer"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/catalog-transfer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-transfer"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/catalog-transfer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-transfer"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/catalog-transfer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-transfer"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/catalog-transfer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-transfer"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/catalog-transfer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/catalog-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/catalog-transfer"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/marketing-playlisting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/marketing-playlisting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/marketing-playlisting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/marketing-playlisting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/marketing-playlisting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/marketing-playlisting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/marketing-playlisting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/marketing-playlisting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/marketing-playlisting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/marketing-playlisting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/marketing-playlisting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/marketing-playlisting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/marketing-playlisting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/marketing-playlisting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/marketing-playlisting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/services/royalty-reporting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/royalty-reporting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/services/royalty-reporting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/royalty-reporting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/services/royalty-reporting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/royalty-reporting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/services/royalty-reporting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/royalty-reporting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/services/royalty-reporting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/royalty-reporting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/services/royalty-reporting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/royalty-reporting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/services/royalty-reporting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/services/royalty-reporting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/services/royalty-reporting"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/legal/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/privacy-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/legal/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/privacy-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/legal/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/privacy-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/legal/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/privacy-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/legal/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/privacy-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/legal/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/privacy-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/legal/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/privacy-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/legal/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/terms-of-service"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/legal/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/terms-of-service"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/legal/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/terms-of-service"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/legal/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/terms-of-service"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/legal/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/terms-of-service"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/legal/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/terms-of-service"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/legal/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/terms-of-service"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/legal/copyright-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/copyright-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/legal/copyright-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/copyright-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/legal/copyright-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/copyright-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/legal/copyright-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/copyright-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/legal/copyright-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/copyright-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/legal/copyright-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/copyright-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/legal/copyright-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/copyright-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/copyright-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/legal/content-id-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/content-id-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/legal/content-id-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/content-id-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/legal/content-id-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/content-id-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/legal/content-id-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/content-id-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/legal/content-id-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/content-id-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/legal/content-id-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/content-id-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/legal/content-id-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/content-id-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/content-id-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/legal/infringement-claims</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/infringement-claims"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/legal/infringement-claims</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/infringement-claims"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/legal/infringement-claims</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/infringement-claims"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/legal/infringement-claims</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/infringement-claims"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/legal/infringement-claims</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/infringement-claims"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/legal/infringement-claims</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/infringement-claims"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/legal/infringement-claims</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/infringement-claims"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/infringement-claims"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/en/legal/submission-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/submission-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/tr/legal/submission-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/submission-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/de/legal/submission-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/submission-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/fr/legal/submission-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/submission-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/it/legal/submission-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/submission-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pt/legal/submission-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/submission-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://example.com/ru/legal/submission-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://example.com/tr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://example.com/pt/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://example.com/ru/legal/submission-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/en/legal/submission-policy"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

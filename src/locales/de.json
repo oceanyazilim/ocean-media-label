@@ -1,0 +1,400 @@
+{
+  "langName": {
+    "en": "English",
+    "tr": "Türkçe",
+    "de": "Deutsch",
+    "fr": "Français",
+    "it": "Italiano",
+    "pt": "Português",
+    "ru": "Русский"
+  },
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "services": "Leistungen",
+    "artists": "Künstler",
+    "releases": "Veröffentlichungen",
+    "partners": "Partner",
+    "apply": "Bewerbung",
+    "contact": "Kontakt",
+    "faq": "FAQ"
+  },
+  "cta": {
+    "applyDistribution": "Vertrieb beantragen",
+    "exploreServices": "Leistungen entdecken",
+    "submitMusic": "Musik einreichen",
+    "contactTeam": "Unser Team kontaktieren",
+    "learnMore": "Mehr erfahren",
+    "viewAll": "Alle ansehen",
+    "viewService": "Leistung ansehen",
+    "viewRelease": "Veröffentlichung ansehen",
+    "listen": "Anhören",
+    "readMore": "Weiterlesen",
+    "getStarted": "Loslegen",
+    "sendMessage": "Nachricht senden",
+    "backHome": "Zurück zur Startseite",
+    "applyShort": "Bewerben"
+  },
+  "common": {
+    "language": "Sprache",
+    "selectLanguage": "Sprache auswählen",
+    "menu": "Menü",
+    "close": "Schließen",
+    "openMenu": "Menü öffnen",
+    "skipToContent": "Zum Inhalt springen",
+    "all": "Alle",
+    "filterBy": "Filtern nach",
+    "genre": "Genre",
+    "year": "Jahr",
+    "artist": "Künstler",
+    "type": "Typ",
+    "breadcrumbHome": "Startseite",
+    "page": "Seite",
+    "notFoundShort": "Seite nicht gefunden"
+  },
+  "footer": {
+    "tagline": "Ein modernes globales Musikunternehmen, geschaffen für Künstler, Labels, Produzenten, Katalogeigentümer und Rechteinhaber.",
+    "company": "Unternehmen",
+    "servicesCol": "Leistungen",
+    "forArtists": "Für Künstler",
+    "legalCol": "Rechtliches",
+    "contactCol": "Kontakt",
+    "newsletterTitle": "Bleiben Sie informiert",
+    "newsletterText": "Brancheneinblicke und Veröffentlichungs-Updates von Ocean Media.",
+    "emailPlaceholder": "Ihre E-Mail-Adresse",
+    "subscribe": "Abonnieren",
+    "rights": "Alle Rechte vorbehalten.",
+    "builtFor": "Geschaffen für das globale digitale Musik-Ökosystem.",
+    "submitMusic": "Musik einreichen"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Globales Musikunternehmen",
+      "title": "Künstler, Labels & Kataloge weltweit stärken",
+      "subtitle": "Ocean Media unterstützt Künstler, Labels, Produzenten und Rechteinhaber dabei, Musik zu vertreiben, Kataloge zu verwalten, Rechte zu schützen und Hörerschaften über globale digitale Plattformen hinweg auszubauen.",
+      "scrollHint": "Scrollen, um mehr zu entdecken"
+    },
+    "stats": {
+      "title": "Aufgebaut auf realer Katalogarbeit",
+      "items": [
+        { "value": "900+", "label": "Ausgelieferte Veröffentlichungen" },
+        { "value": "300+", "label": "Betreute Künstler" },
+        { "value": "Global", "label": "DSP-Auslieferungsnetzwerk" },
+        { "value": "Genreübergreifend", "label": "Katalogfokus" },
+        { "value": "Unabhängig", "label": "Musik im Mittelpunkt" }
+      ]
+    },
+    "intro": {
+      "eyebrow": "Wer wir sind",
+      "title": "Ein Musikunternehmen für das digitale Zeitalter",
+      "text": "Ocean Media ist ein Musikunternehmen für das digitale Zeitalter – es vereint Vertrieb, Rechtemanagement, Katalogstrategie und künstlerorientiertes Wachstum unter einem Dach. Wir sind nicht nur ein Vertrieb. Wir sind ein langfristiger Partner für die Menschen, die Musik schaffen, besitzen und weiterentwickeln.",
+      "highlight": "Vertrieb, Rechte, Katalog und Wachstum – darauf ausgelegt, zusammenzuwirken."
+    },
+    "who": {
+      "eyebrow": "Mit wem wir arbeiten",
+      "title": "Partner entlang der gesamten musikalischen Wertschöpfungskette",
+      "text": "Von unabhängigen Kreativen bis hin zu etablierten Katalogen unterstützt Ocean Media das gesamte Spektrum des modernen Musikgeschäfts."
+    },
+    "what": {
+      "eyebrow": "Was wir tun",
+      "title": "Durchgängige Leistungen für moderne Musik",
+      "text": "Ein vernetztes Leistungspaket, das eine Veröffentlichung von der Auslieferung bis zum langfristigen Katalogwachstum begleitet."
+    },
+    "network": {
+      "eyebrow": "Globales Vertriebsnetzwerk",
+      "title": "Musik dorthin bringen, wo das Publikum hört",
+      "text": "Ocean Media unterstützt Künstler und Labels dabei, Musik über professionelle Vertriebsprozesse an große Streaming-Plattformen, digitale Stores, Kurzvideo-Plattformen und soziale Musik-Ökosysteme auszuliefern.",
+      "disclaimer": "Die gezeigten Plattformen stellen Auslieferungsziele innerhalb professioneller Vertriebsabläufe dar, vorbehaltlich der Plattformrichtlinien und Berechtigung – keine offiziellen Partnerschaften oder Empfehlungen.",
+      "categories": [
+        { "title": "Streaming-Plattformen", "text": "Veröffentlichungen an die großen Audio-Streaming-Dienste ausliefern, auf denen Hörer Musik entdecken." },
+        { "title": "Digitale Musik-Stores", "text": "Ihren Katalog über digitale Verkaufsplattformen zum Kauf und Download verfügbar machen." },
+        { "title": "Kurzvideo", "text": "Creator-getriebene Kurzvideo-Ökosysteme erreichen, in denen Sounds viral gehen." },
+        { "title": "Soziale Musikplattformen", "text": "Ihre Musik mit sozialen Plattformen verbinden, die auf Teilen und Entdecken ausgerichtet sind." },
+        { "title": "Creator-Plattformen", "text": "Die Creator-Economy mit Musik unterstützen, die – sofern berechtigt – zum Verwenden und Lizenzieren konzipiert ist." }
+      ]
+    },
+    "releases": {
+      "eyebrow": "Ausgewählte Veröffentlichungen",
+      "title": "Aus dem Ocean-Media-Katalog",
+      "text": "Ein Einblick in aktuelle und prägende Veröffentlichungen unseres Rosters."
+    },
+    "discography": {
+      "eyebrow": "Diskografie",
+      "title": "Die Record Wall.",
+      "text": "Ziehen Sie, um ein lebendiges Archiv der Ocean-Media-Veröffentlichungen zu erkunden.",
+      "dragHint": "ZIEHEN ZUM ENTDECKEN",
+      "scrollIndicator": "Entdecken"
+    },
+    "roster": {
+      "eyebrow": "Ausgewählte Künstler",
+      "title": "Das Ocean-Media-Roster",
+      "text": "Eine wachsende Gemeinschaft unabhängiger Talente über Genres und Regionen hinweg."
+    },
+    "why": {
+      "eyebrow": "Warum Ocean Media",
+      "title": "Ein Partner für die lange Strecke",
+      "items": [
+        { "title": "Globale Veröffentlichungsabläufe", "text": "Koordinierte Auslieferung und Veröffentlichungsplanung über weltweite digitale Plattformen hinweg." },
+        { "title": "Transparente Tantiemenabrechnung", "text": "Klare, übersichtliche Berichte, damit Sie die Katalogentwicklung jederzeit verstehen." },
+        { "title": "Rechteorientiertes Katalogmanagement", "text": "Klarheit über die Eigentumsverhältnisse und sorgfältige Dokumentation stehen im Mittelpunkt von allem, was wir verwalten." },
+        { "title": "Mehrsprachige Künstlerbetreuung", "text": "Ein Team und eine Plattform, die darauf ausgelegt sind, Künstler in mehreren Sprachen zu unterstützen." },
+        { "title": "Schnelle Veröffentlichungsabläufe", "text": "Effiziente Prozesse, die Ihren Veröffentlichungskalender in Bewegung halten." },
+        { "title": "Genrespezifisches Marketing", "text": "Marketing- und Playlist-Strategie auf Basis realer Genre-Erfahrung." },
+        { "title": "Langfristige Partnerschaftsmentalität", "text": "Wir investieren in Kataloge und Karrieren, nicht in einmalige Veröffentlichungen." },
+        { "title": "Katalogwachstumsstrategie", "text": "Aktive Strategie, um bestehende Kataloge auffindbar und ertragreich zu halten." },
+        { "title": "Kommunikation mit dem Künstler im Mittelpunkt", "text": "Direkte, ehrliche Kommunikation, ausgerichtet auf Ihre Ziele." }
+      ]
+    },
+    "finalCta": {
+      "title": "Bereit, Ihre nächste Veröffentlichung mit Ocean Media zu gestalten?",
+      "text": "Reichen Sie Ihre Musik ein oder sprechen Sie mit unserem Team über Vertrieb, Label-Services und Katalogwachstum.",
+      "primary": "Musik einreichen",
+      "secondary": "Unser Team kontaktieren"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Über Ocean Media",
+      "title": "Ein modernes Musikunternehmen mit globaler Denkweise",
+      "subtitle": "Wir unterstützen Künstler, Labels und Rechteinhaber dabei, Musik im globalen digitalen Markt zu veröffentlichen, zu schützen, zu verwalten und auszubauen."
+    },
+    "story": {
+      "title": "Unsere Geschichte",
+      "text": "Ocean Media entstand aus einer einfachen Überzeugung: Unabhängige Musik verdient eine globale Infrastruktur. Als sich die Branche zu Streaming, Katalogen und Creator-Plattformen wandelte, brauchten Künstler und Labels mehr als einen Vertrieb – sie brauchten einen Partner, der Rechte, Abläufe und langfristiges Wachstum versteht. Wir führen diese Disziplinen zusammen, damit sich Kreative auf das Wesentliche konzentrieren können: die Musik."
+    },
+    "mission": {
+      "title": "Mission",
+      "text": "Künstler, Labels und Rechteinhaber dabei zu unterstützen, Musik im globalen digitalen Markt zu veröffentlichen, zu schützen, zu verwalten und auszubauen."
+    },
+    "vision": {
+      "title": "Vision",
+      "text": "Ein modernes Musikunternehmen aufzubauen, das unabhängige Kreativität mit globalen digitalen Chancen verbindet."
+    },
+    "values": {
+      "title": "Worauf wir Wert legen",
+      "items": [
+        { "title": "Rechte zuerst", "text": "Klarheit über Eigentumsverhältnisse und Rechteschutz bilden das Fundament jedes Katalogs, mit dem wir arbeiten." },
+        { "title": "Transparenz", "text": "Klare Berichte und ehrliche Kommunikation – immer." },
+        { "title": "Künstlerfokus", "text": "Entscheidungen, die die langfristige Karriere der Kreativen im Blick haben." },
+        { "title": "Operative Exzellenz", "text": "Zuverlässige Auslieferung, saubere Metadaten und verlässliche Abläufe." },
+        { "title": "Globale Perspektive", "text": "Mehrsprachiges, marktübergreifendes Denken von Anfang an." },
+        { "title": "Langfristige Partnerschaft", "text": "Wir wachsen mit den Katalogen und Karrieren, die wir vertreten." }
+      ]
+    },
+    "different": {
+      "title": "Was Ocean Media auszeichnet",
+      "text": "Wir vereinen Vertrieb, Rechtemanagement und Katalogstrategie in einem vernetzten Ablauf – damit Ihre Musik nicht nur ausgeliefert, sondern geschützt, organisiert und auf Wachstum ausgerichtet wird."
+    },
+    "ecosystem": {
+      "title": "Im Inneren des modernen Musik-Ökosystems",
+      "text": "Streaming, Kurzvideo, soziale Plattformen und die Creator-Economy haben grundlegend verändert, wie Musik entdeckt und monetarisiert wird. Ocean Media agiert in diesem gesamten Ökosystem und hilft Ihrem Katalog, auffindbar, geschützt und ertragreich zu bleiben."
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "eyebrow": "Leistungen",
+      "title": "Alles, was Ihre Musik zum Wachsen braucht",
+      "subtitle": "Vom globalen Vertrieb über Rechtemanagement bis hin zur Katalogstrategie – ein vernetztes Leistungspaket für Künstler, Labels und Rechteinhaber."
+    },
+    "labels": {
+      "included": "Was enthalten ist",
+      "benefits": "Wesentliche Vorteile",
+      "cta": "Diese Leistung beantragen",
+      "related": "Verwandte Leistungen",
+      "overview": "Überblick",
+      "ctaText": "Sprechen Sie mit unserem Team darüber, wie diese Leistung zu Ihrem Katalog passt."
+    }
+  },
+  "artistsPage": {
+    "hero": {
+      "eyebrow": "Künstler & Roster",
+      "title": "Die Künstler hinter Ocean Media",
+      "subtitle": "Ein wachsendes Roster unabhängiger Talente über Genres, Sprachen und Regionen hinweg."
+    },
+    "intro": "Ocean Media vertritt und unterstützt eine vielfältige Gemeinschaft von Künstlern. Entdecken Sie unten eine Auswahl unseres Rosters – und wenn Sie dazugehören möchten, würden wir gerne Ihre Musik hören.",
+    "submitTitle": "Sind Sie Künstler oder Label?",
+    "submitText": "Wir halten stets die Ohren offen für neue Talente und Kataloge, die zu unserem Modell passen.",
+    "noResults": "Bislang passen keine Künstler zum ausgewählten Filter."
+  },
+  "releasesPage": {
+    "hero": {
+      "eyebrow": "Veröffentlichungen & Katalog",
+      "title": "Der Ocean-Media-Katalog",
+      "subtitle": "Durchstöbern Sie Veröffentlichungen nach Genres, Künstlern und Jahren."
+    },
+    "noResults": "Bislang passen keine Veröffentlichungen zu den ausgewählten Filtern.",
+    "released": "Veröffentlicht",
+    "version": "Version"
+  },
+  "partnersPage": {
+    "hero": {
+      "eyebrow": "Partner & Netzwerk",
+      "title": "Einblick in das digitale Musiknetzwerk von Ocean Media",
+      "subtitle": "Ocean Media arbeitet über professionelle Vertriebs- und Rechtemanagement-Abläufe, um Musik auf globale digitale Plattformen zu bringen."
+    },
+    "disclaimer": "Ocean Media arbeitet über professionelle Vertriebs- und Rechtemanagement-Abläufe, um Musik auf globale digitale Plattformen zu bringen. Verweise auf Plattformen beschreiben Auslieferungsziele und Ökosysteme, vorbehaltlich deren Richtlinien und Berechtigung – keine offiziellen Partnerschaften oder Empfehlungen.",
+    "sections": [
+      { "title": "Streaming-Ökosystem", "text": "Wir helfen, Veröffentlichungen an die großen Streaming-Dienste auszuliefern, auf denen ein modernes Publikum Musik entdeckt und erneut hört – mit sauberen Metadaten und koordiniertem Veröffentlichungstiming." },
+      { "title": "Soziale Videoplattformen", "text": "Wir unterstützen die Auslieferung an Kurzvideo- und soziale Video-Ökosysteme, in denen Sounds das Entdecken antreiben, und helfen Ihrer Musik, sofern berechtigt, zu nutzbarem Content zu werden." },
+      { "title": "Digitale Stores", "text": "Wir machen Kataloge über digitale Musik-Stores zum Kauf und Download verfügbar und erweitern so die Möglichkeiten, wie Hörer auf Ihre Werke zugreifen können." },
+      { "title": "Creator-Economy", "text": "Wir helfen, Musik innerhalb der Creator-Economy zu positionieren, wo Tracks plattformübergreifend genutzt, geteilt und lizenziert werden, vorbehaltlich der Plattformrichtlinien." },
+      { "title": "Betreuung von Partner-Labels", "text": "Wir bieten operative Unterstützung und Reporting für Partner-Labels, die mehrere Künstler und Veröffentlichungskalender verwalten." },
+      { "title": "Rechte- & Katalog-Infrastruktur", "text": "Unter allem liegen Rechtedokumentation, Klarheit über Eigentumsverhältnisse und ein Katalogmanagement, die Ihre Musik geschützt und organisiert halten." }
+    ]
+  },
+  "apply": {
+    "hero": {
+      "eyebrow": "Bewerben / Musik einreichen",
+      "title": "Reichen Sie Ihre Musik bei Ocean Media ein",
+      "subtitle": "Für Künstler, Labels, Produzenten und Katalogeigentümer. Erzählen Sie uns von Ihrem Projekt, und unser Team wird es prüfen."
+    },
+    "form": {
+      "artistName": "Künstler- / Labelname",
+      "legalName": "Rechtlicher Name / Firmenname",
+      "email": "E-Mail",
+      "country": "Land",
+      "language": "Bevorzugte Sprache",
+      "role": "Rolle",
+      "genre": "Genre",
+      "catalogSize": "Kataloggröße",
+      "monthlyListeners": "Monatliche Hörer",
+      "currentDistributor": "Bestehender Vertrieb",
+      "transferring": "Übertragen Sie einen bestehenden Katalog?",
+      "spotify": "Spotify-Link",
+      "appleMusic": "Apple Music-Link",
+      "youtube": "YouTube-Link",
+      "soundcloud": "SoundCloud-Link",
+      "social": "TikTok- / Instagram-Link",
+      "message": "Nachricht",
+      "consent": "Ich bin damit einverstanden, dass Ocean Media diese Informationen zur Prüfung meiner Einreichung speichert und verarbeitet.",
+      "submit": "Bewerbung absenden",
+      "required": "Erforderlich",
+      "optional": "Optional",
+      "selectRole": "Rolle auswählen",
+      "selectGenre": "Genre auswählen",
+      "yes": "Ja",
+      "no": "Nein",
+      "placeholderMessage": "Erzählen Sie uns von Ihrem Projekt, Ihren Zielen und Ihrem Katalog…"
+    },
+    "roles": ["Künstler", "Label", "Produzent", "Katalogeigentümer", "Rechteinhaber", "Manager", "Selbstständiger Unternehmer"],
+    "success": {
+      "title": "Vielen Dank",
+      "text": "Vielen Dank. Unser Team wird Ihre Einreichung prüfen und sich bei Ihnen melden, wenn Ihr Projekt zum Vertriebs- und Label-Services-Modell von Ocean Media passt.",
+      "again": "Weitere Einreichung"
+    }
+  },
+  "faq": {
+    "hero": {
+      "eyebrow": "FAQ",
+      "title": "Häufig gestellte Fragen",
+      "subtitle": "Antworten auf die häufigsten Fragen von Künstlern, Labels und Rechteinhabern."
+    },
+    "items": [
+      { "q": "Wie funktioniert der Musikvertrieb?", "a": "Ocean Media bereitet Ihre Veröffentlichung – Audio, Artwork und Metadaten – auf und hilft, sie über professionelle Vertriebsprozesse an große digitale Plattformen auszuliefern. Die Verfügbarkeit auf einer bestimmten Plattform unterliegt den Richtlinien und der Berechtigung dieser Plattform." },
+      { "q": "Wer kann sich bei Ocean Media bewerben?", "a": "Künstler, Labels, Produzenten, Katalogeigentümer und Rechteinhaber können sich bewerben. Wir prüfen jede Einreichung, um sicherzustellen, dass Projekte zu unserem Vertriebs- und Label-Services-Modell passen." },
+      { "q": "Arbeitet Ocean Media mit Labels zusammen?", "a": "Ja. Wir bieten Label-Services, darunter Veröffentlichungsmanagement für mehrere Künstler, Katalogorganisation, Planung des Veröffentlichungskalenders und Tantiemenabrechnung für Partner-Labels." },
+      { "q": "Kann ich meinen bestehenden Katalog übertragen?", "a": "Ja. Unser Katalogübertragungsprozess umfasst die Prüfung der Veröffentlichungen, die Planung des Vertriebswechsels, die Handhabung von Metadaten sowie ISRC/UPC und die Koordination von Takedown und erneuter Auslieferung, damit Sie wechseln können, ohne die Kontrolle zu verlieren." },
+      { "q": "An welche Plattformen kann meine Musik ausgeliefert werden?", "a": "Wir helfen, Musik an große Streaming-Plattformen, digitale Stores, Kurzvideo-Plattformen und soziale Musik-Ökosysteme auszuliefern. Die konkrete Verfügbarkeit hängt von Rechten, Dokumentation und den Richtlinien der jeweiligen Plattform ab." },
+      { "q": "Wie werden Tantiemen abgerechnet?", "a": "Wir bieten eine transparente Tantiemenabrechnung mit übersichtlichen Abrechnungen und Einblicken in die Katalogentwicklung in einem regelmäßigen Berichtszyklus." },
+      { "q": "Bietet Ocean Media Marketingunterstützung?", "a": "Ja. Wir bieten die Planung von Veröffentlichungskampagnen, die Vorbereitung von Playlist-Pitching, die Ausrichtung von Social-Content und eine genrespezifische Marketingstrategie. Wir garantieren niemals Platzierungen oder Streams." },
+      { "q": "Unterstützt Ocean Media YouTube Content ID?", "a": "Sofern berechtigt, unterstützen wir die Asset-Registrierung, das Claim-Management, das Erlös-Tracking und die Konfliktprüfung auf Videoplattformen, vorbehaltlich der Plattformrichtlinien und Rechtedokumentation." },
+      { "q": "Welche Informationen sind vor der Auslieferung einer Veröffentlichung erforderlich?", "a": "In der Regel fertiges Audio, finales Artwork, korrekte Metadaten, Angaben zu Songwritern und Rechten sowie etwaige ISRC/UPC-Codes. Unser Team führt Sie vor der Auslieferung durch die Checkliste." },
+      { "q": "Wie können Rechteansprüche gehandhabt werden?", "a": "Rechteinhaber können sich mit einer Dokumentation der Eigentumsverhältnisse an unser Rechteteam wenden. Wir prüfen Ansprüche sorgfältig und koordinieren je nach Rechten und Dokumentation die geeigneten nächsten Schritte." }
+    ]
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Kontakt",
+      "title": "Sprechen Sie mit Ocean Media",
+      "subtitle": "Ob Künstler, Label oder Rechteinhaber – wir freuen uns, von Ihnen zu hören."
+    },
+    "form": {
+      "name": "Ihr Name",
+      "email": "E-Mail",
+      "subject": "Betreff",
+      "topic": "Thema",
+      "message": "Nachricht",
+      "submit": "Nachricht senden",
+      "placeholderMessage": "Wie können wir helfen?"
+    },
+    "topics": ["Allgemeine Anfrage", "Künstler-Einreichung", "Label-Partnerschaft", "Rechte- / Urheberrechtsanspruch", "Presse"],
+    "channels": {
+      "title": "Direkte Kanäle",
+      "general": "Allgemeine Anfragen",
+      "artists": "Künstler-Einreichungen",
+      "labels": "Label-Partnerschaften",
+      "rights": "Rechte- & Urheberrechtsansprüche",
+      "press": "Presse"
+    },
+    "applyNote": "Möchten Sie Musik einreichen? Nutzen Sie unser eigenes Bewerbungsformular für die schnellste Prüfung.",
+    "faqNote": "Haben Sie eine kurze Frage? Werfen Sie zuerst einen Blick in unsere FAQ.",
+    "success": "Vielen Dank für Ihre Kontaktaufnahme. Unser Team wird sich in Kürze bei Ihnen melden."
+  },
+  "legalPage": {
+    "hero": {
+      "eyebrow": "Rechtliches",
+      "title": "Rechtliches & Richtlinien",
+      "subtitle": "Transparenz ist uns wichtig. Lesen Sie die Richtlinien, die regeln, wie Ocean Media mit Künstlern, Labels und Rechteinhabern zusammenarbeitet."
+    },
+    "lastUpdated": "Zuletzt aktualisiert",
+    "placeholderNote": "Dieses Dokument wird als professioneller Platzhalterinhalt bereitgestellt und sollte vor der Veröffentlichung von qualifiziertem Rechtsbeistand geprüft werden.",
+    "backToLegal": "Alle rechtlichen Dokumente",
+    "tableOfContents": "Auf dieser Seite"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Diese Seite ist von der Karte abgedriftet",
+    "text": "Die gesuchte Seite existiert nicht oder wurde möglicherweise verschoben. Bringen wir Sie zurück auf Kurs.",
+    "cta": "Zurück zur Startseite"
+  },
+  "breadcrumb": {
+    "services": "Leistungen",
+    "legal": "Rechtliches"
+  },
+  "seo": {
+    "default": {
+      "title": "Ocean Media — Globaler Musikvertrieb, Label-Services & Rechtemanagement",
+      "description": "Ocean Media ist ein modernes globales Musikunternehmen, das Künstler, Labels, Produzenten und Rechteinhaber dabei unterstützt, Musik zu vertreiben, Kataloge zu verwalten, Rechte zu schützen und weltweit Hörerschaften auszubauen."
+    },
+    "home": {
+      "title": "Ocean Media — Globaler Musikvertrieb & Label-Services",
+      "description": "Musik vertreiben, Kataloge verwalten, Rechte schützen und Hörerschaften über globale digitale Plattformen hinweg ausbauen. Ocean Media ist ein Musikunternehmen für Künstler, Labels und Rechteinhaber."
+    },
+    "about": {
+      "title": "Über Ocean Media — Ein modernes globales Musikunternehmen",
+      "description": "Erfahren Sie, wie Ocean Media Musikvertrieb, Rechtemanagement und Katalogstrategie vereint, um unabhängiger Kreativität den Weg zu globalen digitalen Chancen zu ebnen."
+    },
+    "services": {
+      "title": "Leistungen — Vertrieb, Label-Services & Rechtemanagement | Ocean Media",
+      "description": "Entdecken Sie die Leistungen von Ocean Media: Musikvertrieb, Label-Services, Künstlerentwicklung, Rechtemanagement, YouTube Content ID, Katalogmanagement und mehr."
+    },
+    "artists": {
+      "title": "Künstler & Roster | Ocean Media",
+      "description": "Lernen Sie die unabhängigen Künstler kennen, die von Ocean Media über Genres, Sprachen und Regionen hinweg unterstützt werden."
+    },
+    "releases": {
+      "title": "Veröffentlichungen & Katalog | Ocean Media",
+      "description": "Durchstöbern Sie den Ocean-Media-Katalog mit Veröffentlichungen über Genres, Künstler und Jahre hinweg."
+    },
+    "partners": {
+      "title": "Partner & Netzwerk | Ocean Media",
+      "description": "Entdecken Sie, wie die professionellen Vertriebs- und Rechteabläufe von Ocean Media helfen, Musik auf globale digitale Plattformen zu bringen."
+    },
+    "apply": {
+      "title": "Bewerben / Musik einreichen | Ocean Media",
+      "description": "Reichen Sie Ihre Musik bei Ocean Media ein. Für Künstler, Labels, Produzenten und Katalogeigentümer, die globalen Vertrieb und Label-Services suchen."
+    },
+    "faq": {
+      "title": "FAQ — Vertrieb, Tantiemen & Rechte | Ocean Media",
+      "description": "Antworten auf häufige Fragen zu Musikvertrieb, Tantiemen, Katalogübertragung, Content ID und der Zusammenarbeit mit Ocean Media."
+    },
+    "contact": {
+      "title": "Ocean Media kontaktieren",
+      "description": "Nehmen Sie Kontakt mit Ocean Media auf – für Künstler-Einreichungen, Label-Partnerschaften, Rechteansprüche und allgemeine Anfragen."
+    },
+    "legal": {
+      "title": "Rechtliches & Richtlinien | Ocean Media",
+      "description": "Lesen Sie die Datenschutzrichtlinie, die Nutzungsbedingungen, die Urheberrechtsrichtlinie, die Content-ID-Richtlinie und das Verfahren bei Rechtsverletzungsansprüchen von Ocean Media."
+    }
+  }
+}

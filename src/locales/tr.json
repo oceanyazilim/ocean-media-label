@@ -1,0 +1,400 @@
+{
+  "langName": {
+    "en": "English",
+    "tr": "Türkçe",
+    "de": "Deutsch",
+    "fr": "Français",
+    "it": "Italiano",
+    "pt": "Português",
+    "ru": "Русский"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "services": "Hizmetler",
+    "artists": "Sanatçılar",
+    "releases": "Yayınlar",
+    "partners": "Partnerler",
+    "apply": "Başvuru",
+    "contact": "İletişim",
+    "faq": "SSS"
+  },
+  "cta": {
+    "applyDistribution": "Dağıtım Başvurusu",
+    "exploreServices": "Hizmetleri Keşfedin",
+    "submitMusic": "Müziğinizi Gönderin",
+    "contactTeam": "Ekibimizle İletişime Geçin",
+    "learnMore": "Daha fazla bilgi",
+    "viewAll": "Tümünü görüntüle",
+    "viewService": "Hizmeti görüntüle",
+    "viewRelease": "Yayını görüntüle",
+    "listen": "Dinle",
+    "readMore": "Devamını oku",
+    "getStarted": "Hemen başlayın",
+    "sendMessage": "Mesaj gönder",
+    "backHome": "Ana sayfaya dön",
+    "applyShort": "Başvur"
+  },
+  "common": {
+    "language": "Dil",
+    "selectLanguage": "Dil seçin",
+    "menu": "Menü",
+    "close": "Kapat",
+    "openMenu": "Menüyü aç",
+    "skipToContent": "İçeriğe geç",
+    "all": "Tümü",
+    "filterBy": "Filtrele",
+    "genre": "Tür",
+    "year": "Yıl",
+    "artist": "Sanatçı",
+    "type": "Tür",
+    "breadcrumbHome": "Ana Sayfa",
+    "page": "Sayfa",
+    "notFoundShort": "Sayfa bulunamadı"
+  },
+  "footer": {
+    "tagline": "Sanatçılar, plak şirketleri, prodüktörler, katalog sahipleri ve hak sahipleri için tasarlanmış modern, küresel bir müzik şirketi.",
+    "company": "Şirket",
+    "servicesCol": "Hizmetler",
+    "forArtists": "Sanatçılar İçin",
+    "legalCol": "Yasal",
+    "contactCol": "İletişim",
+    "newsletterTitle": "Gelişmelerden haberdar olun",
+    "newsletterText": "Ocean Media'dan sektör analizleri ve yayın güncellemeleri.",
+    "emailPlaceholder": "E-posta adresiniz",
+    "subscribe": "Abone ol",
+    "rights": "Tüm hakları saklıdır.",
+    "builtFor": "Küresel dijital müzik ekosistemi için tasarlandı.",
+    "submitMusic": "Müziğinizi gönderin"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Küresel Müzik Şirketi",
+      "title": "Dünya Genelinde Sanatçıları, Plak Şirketlerini ve Katalogları Güçlendiriyoruz",
+      "subtitle": "Ocean Media; sanatçıların, plak şirketlerinin, prodüktörlerin ve hak sahiplerinin müziklerini dağıtmalarına, kataloglarını yönetmelerine, haklarını korumalarına ve küresel dijital platformlarda dinleyici kitlelerini büyütmelerine yardımcı olur.",
+      "scrollHint": "Keşfetmek için kaydırın"
+    },
+    "stats": {
+      "title": "Gerçek katalog operasyonları üzerine kurulu",
+      "items": [
+        { "value": "900+", "label": "Yayınlanan eser" },
+        { "value": "300+", "label": "Desteklenen sanatçı" },
+        { "value": "Küresel", "label": "DSP dağıtım ağı" },
+        { "value": "Çok türlü", "label": "Katalog odağı" },
+        { "value": "Bağımsız", "label": "Müzik öncelikli yaklaşım" }
+      ]
+    },
+    "intro": {
+      "eyebrow": "Biz kimiz",
+      "title": "Dijital çağ için kurulmuş bir müzik şirketi",
+      "text": "Ocean Media, dijital çağ için kurulmuş bir müzik şirketidir — dağıtım, hak yönetimi, katalog stratejisi ve sanatçı odaklı büyümeyi tek bir çatı altında birleştirir. Biz yalnızca bir dağıtımcı değiliz. Müziği üreten, sahibi olan ve geliştiren insanlar için uzun vadeli bir partneriz.",
+      "highlight": "Dağıtım, haklar, katalog ve büyüme — birlikte çalışmak üzere tasarlandı."
+    },
+    "who": {
+      "eyebrow": "Kimlerle çalışıyoruz",
+      "title": "Müzik değer zincirinin her noktasında partnerler",
+      "text": "Bağımsız üreticilerden köklü kataloglara kadar, Ocean Media modern müzik işinin tüm yelpazesini destekler."
+    },
+    "what": {
+      "eyebrow": "Ne yapıyoruz",
+      "title": "Modern müzik için uçtan uca hizmetler",
+      "text": "Bir yayını dağıtımdan uzun vadeli katalog büyümesine taşıyan, birbirine bağlı bir hizmet bütünü."
+    },
+    "network": {
+      "eyebrow": "Küresel dağıtım ağı",
+      "title": "Müziği dinleyicilerin olduğu yere ulaştırın",
+      "text": "Ocean Media, profesyonel dağıtım operasyonları aracılığıyla sanatçıların ve plak şirketlerinin müziklerini büyük yayın platformlarına, dijital mağazalara, kısa video platformlarına ve sosyal müzik ekosistemlerine ulaştırmasına yardımcı olur.",
+      "disclaimer": "Gösterilen platformlar, profesyonel dağıtım iş akışları kapsamındaki teslimat noktalarını temsil eder; platform politikalarına ve uygunluğa tabidir — resmi ortaklık veya onay anlamına gelmez.",
+      "categories": [
+        { "title": "Yayın platformları", "text": "Dinleyicilerin müzik keşfettiği başlıca ses yayın hizmetlerine yayınlarınızı ulaştırın." },
+        { "title": "Dijital müzik mağazaları", "text": "Kataloğunuzu dijital mağazalarda satın alma ve indirme için erişilebilir kılın." },
+        { "title": "Kısa video", "text": "Seslerin viral olduğu, üretici odaklı kısa video ekosistemlerine ulaşın." },
+        { "title": "Sosyal müzik platformları", "text": "Müziğinizi paylaşım ve keşif üzerine kurulu sosyal platformlara bağlayın." },
+        { "title": "Üretici platformları", "text": "Uygun olduğu yerde kullanılmak ve lisanslanmak üzere tasarlanan müzikle üretici ekonomisini destekleyin." }
+      ]
+    },
+    "releases": {
+      "eyebrow": "Öne çıkan yayınlar",
+      "title": "Ocean Media kataloğundan",
+      "text": "Kadromuzdaki güncel ve imza niteliğindeki yayınlardan bir kesit."
+    },
+    "discography": {
+      "eyebrow": "Diskografi",
+      "title": "Plak Duvarı.",
+      "text": "Ocean Media yayınlarından oluşan yaşayan bir arşivi keşfetmek için sürükleyin.",
+      "dragHint": "KEŞFETMEK İÇİN SÜRÜKLEYİN",
+      "scrollIndicator": "Keşfet"
+    },
+    "roster": {
+      "eyebrow": "Öne çıkan sanatçılar",
+      "title": "Ocean Media kadrosu",
+      "text": "Türler ve bölgeler arasında büyüyen bir bağımsız yetenekler topluluğu."
+    },
+    "why": {
+      "eyebrow": "Neden Ocean Media",
+      "title": "Uzun vade için tasarlanmış bir partner",
+      "items": [
+        { "title": "Küresel yayın operasyonları", "text": "Dünya genelindeki dijital platformlarda koordineli teslimat ve yayın planlaması." },
+        { "title": "Şeffaf telif raporlaması", "text": "Katalog performansını her zaman anlamanızı sağlayan açık ve düzenli raporlama." },
+        { "title": "Hak odaklı katalog yönetimi", "text": "Yönettiğimiz her şeyin merkezinde sahiplik netliği ve belgelendirme yer alır." },
+        { "title": "Çok dilli sanatçı desteği", "text": "Sanatçıları birden fazla dilde desteklemek için kurulmuş bir ekip ve platform." },
+        { "title": "Hızlı yayın iş akışları", "text": "Yayın takviminizi hareket halinde tutan verimli operasyonlar." },
+        { "title": "Tür odaklı pazarlama", "text": "Gerçek tür deneyimiyle şekillenen pazarlama ve çalma listesi stratejisi." },
+        { "title": "Uzun vadeli partnerlik anlayışı", "text": "Tek seferlik yayınlara değil, kataloglara ve kariyerlere yatırım yaparız." },
+        { "title": "Katalog büyüme stratejisi", "text": "Mevcut katalogları keşfedilebilir ve kazanç sağlar tutmak için aktif strateji." },
+        { "title": "Sanatçı öncelikli iletişim", "text": "Hedeflerinize göre kurulmuş doğrudan ve dürüst iletişim." }
+      ]
+    },
+    "finalCta": {
+      "title": "Bir sonraki yayınınızı Ocean Media ile oluşturmaya hazır mısınız?",
+      "text": "Müziğinizi gönderin ya da dağıtım, plak şirketi hizmetleri ve katalog büyümesi hakkında ekibimizle konuşun.",
+      "primary": "Müziğinizi Gönderin",
+      "secondary": "Ekibimizle İletişime Geçin"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Ocean Media Hakkında",
+      "title": "Küresel vizyona sahip modern bir müzik şirketi",
+      "subtitle": "Sanatçıların, plak şirketlerinin ve hak sahiplerinin müziklerini küresel dijital pazarda yayınlamasına, korumasına, yönetmesine ve büyütmesine yardımcı oluyoruz."
+    },
+    "story": {
+      "title": "Hikayemiz",
+      "text": "Ocean Media basit bir inanç üzerine kuruldu: bağımsız müzik, küresel bir altyapıyı hak eder. Sektör yayın, katalog ve üretici platformlarına kayarken, sanatçıların ve plak şirketlerinin bir dağıtımcıdan fazlasına ihtiyacı vardı — hakları, operasyonları ve uzun vadeli büyümeyi anlayan bir partnere. Bu disiplinleri bir araya getiriyoruz ki üreticiler asıl önemli olana odaklanabilsin: müziğe."
+    },
+    "mission": {
+      "title": "Misyon",
+      "text": "Sanatçıların, plak şirketlerinin ve hak sahiplerinin müziklerini küresel dijital pazarda yayınlamasına, korumasına, yönetmesine ve büyütmesine yardımcı olmak."
+    },
+    "vision": {
+      "title": "Vizyon",
+      "text": "Bağımsız yaratıcılığı küresel dijital fırsatla buluşturan modern bir müzik şirketi kurmak."
+    },
+    "values": {
+      "title": "Değerlerimiz",
+      "items": [
+        { "title": "Önce haklar", "text": "Dokunduğumuz her kataloğun temelinde sahiplik netliği ve hak koruması yatar." },
+        { "title": "Şeffaflık", "text": "Her zaman açık raporlama ve dürüst iletişim." },
+        { "title": "Sanatçı odağı", "text": "Üreticinin uzun vadeli kariyeri göz önünde bulundurularak alınan kararlar." },
+        { "title": "Operasyonel mükemmellik", "text": "Güvenilir teslimat, temiz meta veri ve sağlam iş akışları." },
+        { "title": "Küresel bakış açısı", "text": "İlk günden itibaren çok dilli, çok pazarlı düşünce." },
+        { "title": "Uzun vadeli partnerlik", "text": "Temsil ettiğimiz kataloglar ve kariyerlerle birlikte büyürüz." }
+      ]
+    },
+    "different": {
+      "title": "Ocean Media'yı farklı kılan ne",
+      "text": "Dağıtım, hak yönetimi ve katalog stratejisini birbirine bağlı tek bir operasyonda birleştiriyoruz — böylece müziğiniz yalnızca teslim edilmekle kalmaz, aynı zamanda korunur, düzenlenir ve büyümeye konumlandırılır."
+    },
+    "ecosystem": {
+      "title": "Modern müzik ekosisteminin içinde",
+      "text": "Yayın, kısa video, sosyal platformlar ve üretici ekonomisi, müziğin keşfedilme ve gelir elde etme biçimini yeniden şekillendirdi. Ocean Media bu ekosistemin her noktasında çalışarak kataloğunuzun keşfedilebilir, korunmuş ve kazanç sağlar kalmasına yardımcı olur."
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "eyebrow": "Hizmetler",
+      "title": "Müziğinizin büyümesi için gereken her şey",
+      "subtitle": "Küresel dağıtımdan hak yönetimine ve katalog stratejisine — sanatçılar, plak şirketleri ve hak sahipleri için birbirine bağlı bir hizmet bütünü."
+    },
+    "labels": {
+      "included": "Neler dahil",
+      "benefits": "Temel avantajlar",
+      "cta": "Bu hizmete başvurun",
+      "related": "İlgili hizmetler",
+      "overview": "Genel bakış",
+      "ctaText": "Bu hizmetin kataloğunuza nasıl uyduğu hakkında ekibimizle konuşun."
+    }
+  },
+  "artistsPage": {
+    "hero": {
+      "eyebrow": "Sanatçılar ve Kadro",
+      "title": "Ocean Media'nın arkasındaki sanatçılar",
+      "subtitle": "Türler, diller ve bölgeler arasında büyüyen bir bağımsız yetenekler kadrosu."
+    },
+    "intro": "Ocean Media, çeşitli bir sanatçı topluluğunu temsil eder ve destekler. Aşağıda kadromuzdan bir seçkiyi keşfedin — ve katılmak isterseniz, müziğinizi duymaktan mutluluk duyarız.",
+    "submitTitle": "Bir sanatçı ya da plak şirketi misiniz?",
+    "submitText": "Modelimize uyan yeni yetenekleri ve katalogları her zaman dinliyoruz.",
+    "noResults": "Seçili filtreyle eşleşen henüz bir sanatçı yok."
+  },
+  "releasesPage": {
+    "hero": {
+      "eyebrow": "Yayınlar ve Katalog",
+      "title": "Ocean Media kataloğu",
+      "subtitle": "Türlere, sanatçılara ve yıllara göre yayınlara göz atın."
+    },
+    "noResults": "Seçili filtrelerle eşleşen henüz bir yayın yok.",
+    "released": "Yayın tarihi",
+    "version": "Versiyon"
+  },
+  "partnersPage": {
+    "hero": {
+      "eyebrow": "Partnerler ve Ağ",
+      "title": "Ocean Media'nın dijital müzik ağının içinde",
+      "subtitle": "Ocean Media, müziğin küresel dijital platformlara ulaşmasına yardımcı olmak için profesyonel dağıtım ve hak yönetimi iş akışları üzerinden çalışır."
+    },
+    "disclaimer": "Ocean Media, müziğin küresel dijital platformlara ulaşmasına yardımcı olmak için profesyonel dağıtım ve hak yönetimi iş akışları üzerinden çalışır. Platformlara yapılan atıflar, teslimat noktalarını ve ekosistemleri tanımlar; bunların politikalarına ve uygunluğa tabidir — resmi ortaklık veya onay anlamına gelmez.",
+    "sections": [
+      { "title": "Yayın ekosistemi", "text": "Modern dinleyicilerin müzik keşfettiği ve yeniden çaldığı başlıca yayın hizmetlerine, temiz meta veri ve koordineli yayın zamanlamasıyla yayın teslimine yardımcı oluyoruz." },
+      { "title": "Sosyal video platformları", "text": "Seslerin keşfi yönlendirdiği kısa video ve sosyal video ekosistemlerine teslimi destekleyerek, uygun olduğu yerde müziğinizin kullanılabilir içeriğe dönüşmesine yardımcı oluyoruz." },
+      { "title": "Dijital mağazalar", "text": "Katalogları dijital müzik mağazalarında satın alma ve indirme için erişilebilir kılarak, dinleyicilerin eserinize erişme yollarını genişletiyoruz." },
+      { "title": "Üretici ekonomisi", "text": "Parçaların platform politikalarına tabi olarak platformlar arasında kullanıldığı, paylaşıldığı ve lisanslandığı üretici ekonomisinde müziği konumlandırmaya yardımcı oluyoruz." },
+      { "title": "Partner plak şirketi desteği", "text": "Birden fazla sanatçıyı ve yayın takvimini yöneten partner plak şirketlerine operasyonel ve raporlama desteği sağlıyoruz." },
+      { "title": "Hak ve katalog altyapısı", "text": "Tüm bunların altında, müziğinizi korunmuş ve düzenli tutan hak belgelendirmesi, sahiplik netliği ve katalog yönetimi yer alır." }
+    ]
+  },
+  "apply": {
+    "hero": {
+      "eyebrow": "Başvuru / Müzik Gönderimi",
+      "title": "Müziğinizi Ocean Media'ya gönderin",
+      "subtitle": "Sanatçılar, plak şirketleri, prodüktörler ve katalog sahipleri için. Projenizi bize anlatın, ekibimiz değerlendirsin."
+    },
+    "form": {
+      "artistName": "Sanatçı / Plak Şirketi Adı",
+      "legalName": "Yasal Ad / Şirket Adı",
+      "email": "E-posta",
+      "country": "Ülke",
+      "language": "Tercih Edilen Dil",
+      "role": "Rol",
+      "genre": "Tür",
+      "catalogSize": "Katalog Büyüklüğü",
+      "monthlyListeners": "Aylık Dinleyici",
+      "currentDistributor": "Mevcut Dağıtımcı",
+      "transferring": "Mevcut bir kataloğu mu aktarıyorsunuz?",
+      "spotify": "Spotify bağlantısı",
+      "appleMusic": "Apple Music bağlantısı",
+      "youtube": "YouTube bağlantısı",
+      "soundcloud": "SoundCloud bağlantısı",
+      "social": "TikTok / Instagram bağlantısı",
+      "message": "Mesaj",
+      "consent": "Ocean Media'nın başvurumu değerlendirmek üzere bu bilgileri saklamasını ve işlemesini kabul ediyorum.",
+      "submit": "Başvuruyu gönder",
+      "required": "Zorunlu",
+      "optional": "İsteğe bağlı",
+      "selectRole": "Bir rol seçin",
+      "selectGenre": "Bir tür seçin",
+      "yes": "Evet",
+      "no": "Hayır",
+      "placeholderMessage": "Projeniz, hedefleriniz ve kataloğunuz hakkında bize bilgi verin…"
+    },
+    "roles": ["Sanatçı", "Plak Şirketi", "Prodüktör", "Katalog Sahibi", "Hak Sahibi", "Menajer", "Bağımsız Girişimci"],
+    "success": {
+      "title": "Teşekkürler",
+      "text": "Teşekkürler. Ekibimiz başvurunuzu değerlendirecek ve projeniz Ocean Media'nın dağıtım ve plak şirketi hizmetleri modeline uyarsa sizinle iletişime geçecek.",
+      "again": "Yeni başvuru gönder"
+    }
+  },
+  "faq": {
+    "hero": {
+      "eyebrow": "SSS",
+      "title": "Sıkça sorulan sorular",
+      "subtitle": "Sanatçıların, plak şirketlerinin ve hak sahiplerinin en sık sorduğu soruların yanıtları."
+    },
+    "items": [
+      { "q": "Müzik dağıtımı nasıl çalışır?", "a": "Ocean Media yayınınızı — ses, kapak görseli ve meta veriyi — hazırlar ve profesyonel dağıtım operasyonları aracılığıyla başlıca dijital platformlara ulaştırmaya yardımcı olur. Herhangi bir platformdaki erişilebilirlik, o platformun politikalarına ve uygunluğa tabidir." },
+      { "q": "Ocean Media'ya kimler başvurabilir?", "a": "Sanatçılar, plak şirketleri, prodüktörler, katalog sahipleri ve hak sahipleri başvurabilir. Projelerin dağıtım ve plak şirketi hizmetleri modelimize uyduğundan emin olmak için her başvuruyu değerlendiririz." },
+      { "q": "Ocean Media plak şirketleriyle çalışır mı?", "a": "Evet. Partner plak şirketleri için çok sanatçılı yayın yönetimi, katalog düzenleme, yayın takvimi planlaması ve telif raporlaması dahil plak şirketi hizmetleri sunuyoruz." },
+      { "q": "Mevcut kataloğumu aktarabilir miyim?", "a": "Evet. Katalog aktarım sürecimiz; yayın incelemesi, dağıtımcı geçiş planlaması, meta veri ve ISRC/UPC yönetimi ile kaldırma ve yeniden teslim koordinasyonunu kapsar; böylece kontrolü kaybetmeden taşınmanıza yardımcı olur." },
+      { "q": "Müziğim hangi platformlara ulaştırılabilir?", "a": "Müziğin başlıca yayın platformlarına, dijital mağazalara, kısa video platformlarına ve sosyal müzik ekosistemlerine ulaştırılmasına yardımcı oluyoruz. Belirli erişilebilirlik; haklara, belgelendirmeye ve her platformun politikalarına bağlıdır." },
+      { "q": "Telifler nasıl raporlanır?", "a": "Düzenli bir raporlama döngüsünde, düzenli ekstreler ve katalog performansı içgörüsüyle şeffaf telif raporlaması sağlıyoruz." },
+      { "q": "Ocean Media pazarlama desteği sağlıyor mu?", "a": "Evet. Yayın kampanyası planlaması, çalma listesi sunum hazırlığı, sosyal içerik yönlendirmesi ve tür odaklı pazarlama stratejisi sunuyoruz. Yerleştirme veya dinlenme garantisi asla vermeyiz." },
+      { "q": "Ocean Media YouTube Content ID destekliyor mu?", "a": "Uygun olduğu durumlarda, platform politikalarına ve hak belgelendirmesine tabi olarak video platformlarında varlık kaydı, talep yönetimi, gelir takibi ve uyuşmazlık incelemesini destekliyoruz." },
+      { "q": "Yayın teslimatından önce hangi bilgiler gereklidir?", "a": "Genellikle tamamlanmış ses, son kapak görseli, doğru meta veri, söz yazarı ve hak bilgileri ve varsa ISRC/UPC kodları gerekir. Ekibimiz teslimat öncesinde kontrol listesi boyunca size rehberlik eder." },
+      { "q": "Hak talepleri nasıl ele alınabilir?", "a": "Hak sahipleri, sahiplik belgeleriyle hak ekibimizle iletişime geçebilir. Talepleri dikkatle inceler ve haklara ve belgelendirmeye bağlı olarak uygun sonraki adımları koordine ederiz." }
+    ]
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "İletişim",
+      "title": "Ocean Media ile konuşun",
+      "subtitle": "İster bir sanatçı, ister bir plak şirketi ya da hak sahibi olun, sizden haber almaktan memnuniyet duyarız."
+    },
+    "form": {
+      "name": "Adınız",
+      "email": "E-posta",
+      "subject": "Konu",
+      "topic": "Başlık",
+      "message": "Mesaj",
+      "submit": "Mesaj gönder",
+      "placeholderMessage": "Size nasıl yardımcı olabiliriz?"
+    },
+    "topics": ["Genel sorular", "Sanatçı başvurusu", "Plak şirketi ortaklığı", "Hak / telif talebi", "Basın"],
+    "channels": {
+      "title": "Doğrudan kanallar",
+      "general": "Genel sorular",
+      "artists": "Sanatçı başvuruları",
+      "labels": "Plak şirketi ortaklıkları",
+      "rights": "Hak ve telif talepleri",
+      "press": "Basın"
+    },
+    "applyNote": "Müzik mi göndermek istiyorsunuz? En hızlı değerlendirme için özel başvuru formumuzu kullanın.",
+    "faqNote": "Kısa bir sorunuz mu var? Önce SSS bölümümüze göz atın.",
+    "success": "Bize ulaştığınız için teşekkürler. Ekibimiz en kısa sürede size geri dönecek."
+  },
+  "legalPage": {
+    "hero": {
+      "eyebrow": "Yasal",
+      "title": "Yasal bilgiler ve politikalar",
+      "subtitle": "Şeffaflık önemlidir. Ocean Media'nın sanatçılar, plak şirketleri ve hak sahipleriyle nasıl çalıştığını düzenleyen politikaları inceleyin."
+    },
+    "lastUpdated": "Son güncelleme",
+    "placeholderNote": "Bu belge, profesyonel örnek içerik olarak sağlanmıştır ve yayınlanmadan önce nitelikli hukuk danışmanları tarafından gözden geçirilmelidir.",
+    "backToLegal": "Tüm yasal belgeler",
+    "tableOfContents": "Bu sayfada"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Bu sayfa haritadan kaybolmuş",
+    "text": "Aradığınız sayfa mevcut değil ya da taşınmış olabilir. Sizi yeniden rotaya alalım.",
+    "cta": "Ana sayfaya dön"
+  },
+  "breadcrumb": {
+    "services": "Hizmetler",
+    "legal": "Yasal"
+  },
+  "seo": {
+    "default": {
+      "title": "Ocean Media — Küresel Müzik Dağıtımı, Plak Şirketi Hizmetleri ve Hak Yönetimi",
+      "description": "Ocean Media; sanatçıların, plak şirketlerinin, prodüktörlerin ve hak sahiplerinin müzik dağıtmasına, katalog yönetmesine, hak korumasına ve dünya genelinde dinleyici kitlelerini büyütmesine yardımcı olan modern, küresel bir müzik şirketidir."
+    },
+    "home": {
+      "title": "Ocean Media — Küresel Müzik Dağıtımı ve Plak Şirketi Hizmetleri",
+      "description": "Müzik dağıtın, katalog yönetin, hakları koruyun ve küresel dijital platformlarda dinleyici kitlelerinizi büyütün. Ocean Media, sanatçılar, plak şirketleri ve hak sahipleri için kurulmuş bir müzik şirketidir."
+    },
+    "about": {
+      "title": "Ocean Media Hakkında — Modern, Küresel Bir Müzik Şirketi",
+      "description": "Ocean Media'nın bağımsız yaratıcılığı küresel dijital fırsata ulaştırmak için müzik dağıtımını, hak yönetimini ve katalog stratejisini nasıl bir araya getirdiğini öğrenin."
+    },
+    "services": {
+      "title": "Hizmetler — Dağıtım, Plak Şirketi Hizmetleri ve Hak Yönetimi | Ocean Media",
+      "description": "Ocean Media'nın hizmetlerini keşfedin: müzik dağıtımı, plak şirketi hizmetleri, sanatçı geliştirme, hak yönetimi, YouTube Content ID, katalog yönetimi ve daha fazlası."
+    },
+    "artists": {
+      "title": "Sanatçılar ve Kadro | Ocean Media",
+      "description": "Ocean Media tarafından türler, diller ve bölgeler arasında desteklenen bağımsız sanatçılarla tanışın."
+    },
+    "releases": {
+      "title": "Yayınlar ve Katalog | Ocean Media",
+      "description": "Türler, sanatçılar ve yıllar arasında Ocean Media yayın kataloğuna göz atın."
+    },
+    "partners": {
+      "title": "Partnerler ve Ağ | Ocean Media",
+      "description": "Ocean Media'nın profesyonel dağıtım ve hak iş akışlarının müziğin küresel dijital platformlara ulaşmasına nasıl yardımcı olduğunu keşfedin."
+    },
+    "apply": {
+      "title": "Başvuru / Müzik Gönderimi | Ocean Media",
+      "description": "Müziğinizi Ocean Media'ya gönderin. Küresel dağıtım ve plak şirketi hizmetleri arayan sanatçılar, plak şirketleri, prodüktörler ve katalog sahipleri için."
+    },
+    "faq": {
+      "title": "SSS — Dağıtım, Telifler ve Haklar | Ocean Media",
+      "description": "Müzik dağıtımı, telifler, katalog aktarımı, Content ID ve Ocean Media ile çalışma hakkında sık sorulan soruların yanıtları."
+    },
+    "contact": {
+      "title": "Ocean Media ile İletişim",
+      "description": "Sanatçı başvuruları, plak şirketi ortaklıkları, hak talepleri ve genel sorular için Ocean Media ile iletişime geçin."
+    },
+    "legal": {
+      "title": "Yasal Bilgiler ve Politikalar | Ocean Media",
+      "description": "Ocean Media'nın gizlilik politikasını, hizmet şartlarını, telif politikasını, Content ID politikasını ve ihlal talepleri sürecini inceleyin."
+    }
+  }
+}
