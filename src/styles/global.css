@@ -35,6 +35,9 @@
   --accent-strong: #000000;
   --accent-ink: #ffffff;       /* readable text on accent */
 
+  /* State — the one non-mono colour, reserved for form errors */
+  --danger: #b3261e;
+
   /* Gradients (mostly retired in mono system) */
   --grad-ocean: var(--black);
   --grad-text: var(--black);
@@ -51,6 +54,19 @@
   --r-xl: 4px;
   --shadow-card: 0 16px 40px -24px rgba(10, 10, 10, 0.35);
   --shadow-glow: none;
+
+  /* Media placeholder — the warm near-black behind photos and cover art */
+  --surface-dark: #161310;
+
+  /* Motion — one easing curve for every reveal, slide and hover movement */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layers (lowest → highest) */
+  --z-mobile-nav: 90;
+  --z-backdrop: 95;
+  --z-header: 100;
+  --z-curtain: 150;
+  --z-skip-link: 200;
 
   /* Layout */
   --container: 1200px;
@@ -100,6 +116,10 @@ button { font-family: inherit; cursor: pointer; }
 
 ::selection { background: #050505; color: #fff; }
 :focus-visible { outline: 2px solid #050505; outline-offset: 3px; border-radius: 2px; }
+/* Black-on-black is invisible: flip the focus ring on dark surfaces. */
+.section--dark :focus-visible, .hero :focus-visible,
+.feature-split__panel :focus-visible, .feature-split__media :focus-visible, .cta-band :focus-visible,
+.footer :focus-visible, .roster__tile :focus-visible, .wwork__media :focus-visible { outline-color: #fff; }
 
 /* ---------- Layout primitives ---------- */
 .container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: clamp(18px, 4vw, 44px); }
@@ -112,7 +132,7 @@ button { font-family: inherit; cursor: pointer; }
 .section--dark p { color: #b3b3b3; }
 
 .skip-link {
-  position: absolute; left: -9999px; top: 0; z-index: 200;
+  position: absolute; left: -9999px; top: 0; z-index: var(--z-skip-link);
   background: var(--black); color: #fff; padding: 10px 16px; font-weight: 700;
 }
 .skip-link:focus { left: 0; }
@@ -131,8 +151,6 @@ button { font-family: inherit; cursor: pointer; }
 .section-head--center { margin-inline: auto; text-align: center; }
 .section-head p { color: var(--muted); font-size: 1.06rem; text-transform: none; }
 
-.gradient-text { color: var(--white); }
-
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
@@ -142,6 +160,8 @@ button { font-family: inherit; cursor: pointer; }
   transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   white-space: nowrap;
 }
+.btn:active { transform: translateY(1px); }
+.btn:disabled, .btn[aria-disabled='true'] { opacity: 0.45; cursor: not-allowed; pointer-events: none; }
 .btn--primary { background: var(--black); color: #fff; border-color: var(--black); }
 .btn--primary:hover { background: #fff; color: #050505; }
 .btn--ghost { background: transparent; border-color: var(--black); color: var(--black); }
@@ -149,10 +169,9 @@ button { font-family: inherit; cursor: pointer; }
 .btn--small { padding: 11px 20px; font-size: 0.78rem; }
 .btn--block { width: 100%; }
 
-/* Soft pink/lilac round CTA (FIND OUT MORE, SEE ALL ARTICLES) */
+/* Round pill CTA (FIND OUT MORE, SEE ALL ARTICLES) */
 .btn--accent { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); border-radius: 999px; padding: 16px 30px; }
 .btn--accent:hover { background: var(--accent-strong); border-color: var(--accent-strong); color: var(--accent-ink); transform: translateY(-2px); }
-.btn--round { border-radius: 999px; }
 
 /* believe "LEARN MORE +" text link */
 .link-arrow {
@@ -188,22 +207,14 @@ button { font-family: inherit; cursor: pointer; }
 .grid--2 { grid-template-columns: repeat(2, 1fr); }
 .grid--3 { grid-template-columns: repeat(3, 1fr); }
 .grid--4 { grid-template-columns: repeat(4, 1fr); }
-.grid--auto { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
 .grid--cards { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 @media (max-width: 960px) { .grid--4 { grid-template-columns: repeat(2, 1fr); } .grid--3 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .grid--2, .grid--3, .grid--4 { grid-template-columns: 1fr; } }
 
 /* ---------- Two-circle "believe" motif ---------- */
-.dots-motif { display: inline-grid; grid-auto-flow: column; }
-.dots-motif span { width: 38px; height: 38px; border-radius: 50%; background: #fff; mix-blend-mode: difference; }
-.dots-motif span + span { margin-left: -14px; }
 
 /* ---------- Background textures ---------- */
 .bg-grid { background-image: none; }
-.bg-vignette::after {
-  content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(180deg, transparent 50%, rgba(10, 10, 10, 0.5) 100%);
-}
 
 /* ---------- Utility ---------- */
 .muted { color: var(--muted); }
@@ -215,12 +226,22 @@ button { font-family: inherit; cursor: pointer; }
 .wrap { flex-wrap: wrap; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
 .divider { height: 1px; background: var(--line); border: 0; margin: 0; }
-.fade-up { opacity: 0; transform: translateY(24px); animation: fadeUp 0.7s ease forwards; }
 @keyframes fadeUp { to { opacity: 1; transform: none; } }
-.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
-.reveal.is-visible { opacity: 1; transform: none; }
-.reveal--img { opacity: 0; transform: scale(1.04); transition: opacity 0.9s ease, transform 1.1s cubic-bezier(0.16, 1, 0.3, 1); }
-.reveal--img.is-visible { opacity: 1; transform: none; }
-@media (prefers-reduced-motion: reduce) {
-  .reveal, .reveal--img { opacity: 1 !important; transform: none !important; }
+
+/* ---------- Auto scroll-reveal (utils/useAutoReveal.js) ----------
+   data-rv = hidden start state, data-rv-in = revealed. Both attributes are
+   removed again once the transition has finished. */
+[data-rv] {
+  opacity: 0;
+  transition: opacity 0.8s var(--ease-out), transform 0.9s var(--ease-out), clip-path 1s var(--ease-out);
+  transition-delay: var(--rv-d, 0ms);
+  will-change: opacity, transform;
 }
+[data-rv='up'] { transform: translateY(34px); }
+[data-rv='scale'] { transform: scale(0.94); }
+[data-rv='clip'] { transform: translateY(26px); clip-path: inset(0 0 100% 0); }
+[data-rv][data-rv-in] { opacity: 1; transform: none; clip-path: inset(0 0 0 0); }
+
+/* ---------- Page-change curtain (components/Layout.jsx) ---------- */
+.page-curtain { position: fixed; inset: 0; z-index: var(--z-curtain); background: var(--black); display: grid; place-items: center; pointer-events: none; }
+.page-curtain__logo { height: clamp(40px, 6vw, 64px); width: auto; }

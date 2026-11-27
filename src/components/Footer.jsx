@@ -4,6 +4,11 @@ import LocalLink from './LocalLink.jsx'
 import Logo from './Logo.jsx'
 import Icon from './Icon.jsx'
 import { RevealGroup, Item, fadeUp } from './Motion.jsx'
+import { workWith } from '../data/whoWeWorkWith.js'
+import { legalBySlug } from '../data/legal.js'
+
+// Policies surfaced in the footer bar (the full list lives on /legal).
+const FOOTER_LEGAL = ['privacy-policy', 'terms-of-service'].map(legalBySlug).filter(Boolean)
 
 export default function Footer() {
   const { t, tArr } = useI18n()
@@ -40,8 +45,10 @@ export default function Footer() {
 
             <div className="footer__col">
               <h4>{t('footer.rosterCol')}</h4>
+              <LocalLink to="artists">{t('nav.artists')}</LocalLink>
+              <LocalLink to="releases">{t('nav.releases')}</LocalLink>
               {roster.map((w, i) => (
-                <LocalLink key={i} to="artists">{w.label}</LocalLink>
+                <LocalLink key={i} to={workWith[i]?.to || 'artists'}>{w.label}</LocalLink>
               ))}
             </div>
 
@@ -57,6 +64,13 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <span>© {year} {SITE_NAME}. {t('footer.rights')}</span>
+          <nav className="footer__legal" aria-label={t('footer.legalCol')}>
+            <LocalLink to="legal">{t('footer.legalCol')}</LocalLink>
+            {FOOTER_LEGAL.map((d) => (
+              <LocalLink key={d.slug} to={`legal/${d.slug}`}>{d.title}</LocalLink>
+            ))}
+            <LocalLink to="faq">{t('nav.faq')}</LocalLink>
+          </nav>
           <div className="footer__social">
             <a href={SOCIAL.instagram} aria-label="Instagram" target="_blank" rel="noreferrer"><Icon name="instagram" size={17} /></a>
             <a href={SOCIAL.youtube} aria-label="YouTube" target="_blank" rel="noreferrer"><Icon name="youtube" size={17} /></a>

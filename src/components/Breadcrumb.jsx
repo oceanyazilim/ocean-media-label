@@ -8,10 +8,10 @@ export default function Breadcrumb({ items = [] }) {
     <nav className="breadcrumb" aria-label="Breadcrumb">
       <LocalLink to="">{t('common.breadcrumbHome')}</LocalLink>
       {items.map((item, i) => (
-        <span key={i} style={{ display: 'inline-flex', gap: 8, alignItems: 'center' }}>
+        <span key={i} className="breadcrumb__item">
           <span className="breadcrumb__sep">/</span>
           {i === items.length - 1 || !item.to ? (
-            <span aria-current="page" style={{ color: 'var(--muted)' }}>{item.label}</span>
+            <span aria-current="page" className="breadcrumb__current">{item.label}</span>
           ) : (
             <LocalLink to={item.to}>{item.label}</LocalLink>
           )}

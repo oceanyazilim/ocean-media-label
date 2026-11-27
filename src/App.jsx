@@ -23,7 +23,7 @@ function LangGate() {
   const { lang } = useParams()
   const location = useLocation()
   if (!isSupportedLang(lang)) {
-    return <Navigate to={`/${DEFAULT_LANG}${location.pathname}`} replace />
+    return <Navigate to={`/${DEFAULT_LANG}${location.pathname}${location.search}${location.hash}`} replace />
   }
   return (
     <LanguageProvider>

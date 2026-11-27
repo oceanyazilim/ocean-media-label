@@ -1,15 +1,20 @@
-import { createContext, useContext, useMemo } from 'react'
+import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import { DEFAULT_LANG, LANGUAGES, isSupportedLang } from '../config/site.js'
 
+// English ships in the main bundle: it is the default language and the
+// fallback for any key missing elsewhere. Every other language is its own
+// chunk, fetched only when a visitor actually uses it (see loadLocale).
 import en from '../locales/en.json'
-import tr from '../locales/tr.json'
-import de from '../locales/de.json'
-import fr from '../locales/fr.json'
-import it from '../locales/it.json'
-import pt from '../locales/pt.json'
-import ru from '../locales/ru.json'
-import { extra } from '../locales/extra.js'
+import enExtra from '../locales/extra/en.json'
+
+// Each language has two files that are deep-merged into one dictionary:
+//   locales/<lang>.json        — pages, forms, SEO, shared UI strings
+//   locales/extra/<lang>.json  — the revised homepage sections, header nav,
+//                                service names, search and form messages
+// Keep ALL user-facing text in these files (no hardcoded strings in JSX).
+const baseLoaders = import.meta.glob(['../locales/*.json', '!../locales/en.json'])
+const extraLoaders = import.meta.glob(['../locales/extra/*.json', '!../locales/extra/en.json'])
 
 /** Recursively merge `src` into `target` (objects deep-merged, others overwritten). */
 function deepMerge(target, src) {
@@ -27,14 +32,30 @@ function deepMerge(target, src) {
   return out
 }
 
-const DICTS = {
-  en: deepMerge(en, extra.en),
-  tr: deepMerge(tr, extra.tr),
-  de: deepMerge(de, extra.de),
-  fr: deepMerge(fr, extra.fr),
-  it: deepMerge(it, extra.it),
-  pt: deepMerge(pt, extra.pt),
-  ru: deepMerge(ru, extra.ru),
+// Loaded dictionaries, by language code.
+const DICTS = { en: deepMerge(en, enExtra) }
+const pending = {}
+
+export const hasLocale = (lang) => Boolean(DICTS[lang])
+
+/**
+ * Make a language's dictionary available. Resolves immediately when it is
+ * already loaded; concurrent calls share one request. Call it BEFORE showing
+ * a language (app start, language switch) so nothing flashes in English.
+ */
+export function loadLocale(lang) {
+  if (DICTS[lang] || !isSupportedLang(lang)) return Promise.resolve()
+  pending[lang] ||= Promise.all([
+    baseLoaders[`../locales/${lang}.json`](),
+    extraLoaders[`../locales/extra/${lang}.json`](),
+  ])
+    .then(([base, extra]) => {
+      DICTS[lang] = deepMerge(base.default, extra.default)
+    })
+    .finally(() => {
+      delete pending[lang]
+    })
+  return pending[lang]
 }
 
 const I18nContext = createContext({ lang: DEFAULT_LANG })
@@ -67,6 +88,18 @@ export function LanguageProvider({ children }) {
   const lang = isSupportedLang(rawLang) ? rawLang : DEFAULT_LANG
   const meta = LANGUAGES.find((l) => l.code === lang) || LANGUAGES[0]
 
+  // Safety net: main.jsx and the language switchers preload the dictionary
+  // before a language is shown. If one is reached some other way, load it
+  // now and re-render (English shows in the meantime).
+  const [, setLoaded] = useState(0)
+  useEffect(() => {
+    if (hasLocale(lang)) return
+    let alive = true
+    loadLocale(lang).then(() => alive && setLoaded((n) => n + 1), () => {})
+    return () => { alive = false }
+  }, [lang])
+  const ready = hasLocale(lang)
+
   const value = useMemo(
     () => ({
       lang,
@@ -80,7 +113,8 @@ export function LanguageProvider({ children }) {
       // tRaw: resolve to whatever type the locale holds (objects, arrays)
       tRaw: (key) => translate(lang, key),
     }),
-    [lang, meta]
+    // `ready` so consumers re-read their strings once a late dictionary lands
+    [lang, meta, ready]
   )
 
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>

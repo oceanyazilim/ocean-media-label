@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import Seo from '../components/Seo.jsx'
 import Breadcrumb from '../components/Breadcrumb.jsx'
 import LocalLink from '../components/LocalLink.jsx'
@@ -6,6 +6,7 @@ import Icon from '../components/Icon.jsx'
 import { useI18n } from '../i18n/index.jsx'
 import { CONTACT } from '../config/site.js'
 import { breadcrumbSchema } from '../utils/schema.js'
+import { submitForm } from '../utils/submitForm.js'
 
 export default function Contact() {
   const { t, tArr, lang } = useI18n()
@@ -13,14 +14,29 @@ export default function Contact() {
   const topics = tArr('contact.topics')
   const [data, setData] = useState({ name: '', email: '', topic: '', subject: '', message: '' })
   const [sent, setSent] = useState(false)
+  const [status, setStatus] = useState('idle') // 'idle' | 'sending' | 'error'
+  const successRef = useRef(null)
+
+  useEffect(() => {
+    if (sent) successRef.current?.focus()
+  }, [sent])
 
   function update(e) {
     const { name, value } = e.target
     setData((d) => ({ ...d, [name]: value }))
   }
-  function onSubmit(e) {
+  async function onSubmit(e) {
     e.preventDefault()
-    setSent(true)
+    if (status === 'sending') return // ignore double submits
+    setStatus('sending')
+    try {
+      await submitForm('contact', data)
+      setStatus('idle')
+      setSent(true)
+    } catch {
+      // Keep everything the visitor typed so they can simply try again.
+      setStatus('error')
+    }
   }
 
   const channels = [
@@ -54,7 +70,7 @@ export default function Contact() {
           <div className="split" style={{ alignItems: 'start' }}>
             <div>
               {sent ? (
-                <div className="form-success">
+                <div className="form-success" ref={successRef} tabIndex={-1} role="status">
                   <span className="card__icon" style={{ margin: '0 auto 14px' }}><Icon name="check" size={22} /></span>
                   <h3>{t('apply.success.title')}</h3>
                   <p className="muted mb-0">{t('contact.success')}</p>
@@ -63,12 +79,12 @@ export default function Contact() {
                 <form className="form" onSubmit={onSubmit}>
                   <div className="form-grid">
                     <div className="field">
-                      <label htmlFor="name">{c('name')}</label>
-                      <input className="input" id="name" name="name" value={data.name} onChange={update} required />
+                      <label htmlFor="name">{c('name')} <span className="req">*</span></label>
+                      <input className="input" id="name" name="name" value={data.name} onChange={update} required autoComplete="name" />
                     </div>
                     <div className="field">
-                      <label htmlFor="email">{c('email')}</label>
-                      <input className="input" type="email" id="email" name="email" value={data.email} onChange={update} required />
+                      <label htmlFor="email">{c('email')} <span className="req">*</span></label>
+                      <input className="input" type="email" id="email" name="email" value={data.email} onChange={update} required autoComplete="email" />
                     </div>
                     <div className="field">
                       <label htmlFor="topic">{c('topic')}</label>
@@ -82,11 +98,14 @@ export default function Contact() {
                       <input className="input" id="subject" name="subject" value={data.subject} onChange={update} />
                     </div>
                     <div className="field field--full">
-                      <label htmlFor="message">{c('message')}</label>
+                      <label htmlFor="message">{c('message')} <span className="req">*</span></label>
                       <textarea className="textarea" id="message" name="message" value={data.message} onChange={update} placeholder={c('placeholderMessage')} required />
                     </div>
                   </div>
-                  <button type="submit" className="btn btn--primary">{c('submit')} <Icon name="arrow" size={18} /></button>
+                  {status === 'error' && <p className="form__error" role="alert">{t('common.formError')}</p>}
+                  <button type="submit" className="btn btn--primary" disabled={status === 'sending'} aria-busy={status === 'sending'}>
+                    {status === 'sending' ? t('common.sending') : c('submit')} <Icon name="arrow" size={18} />
+                  </button>
                 </form>
               )}
             </div>

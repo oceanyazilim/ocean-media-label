@@ -71,7 +71,7 @@ export default function Roster() {
             return (
               <Item variants={scaleIn} className={cls('roster__tile--artist')} key={tile.slug}>
                 <LocalLink
-                  to="artists"
+                  to={`artists#${tile.slug}`}
                   className="roster__tile-link"
                   onMouseEnter={() => setHovered(tile.name)}
                   onMouseLeave={() => setHovered(null)}
@@ -80,7 +80,7 @@ export default function Roster() {
                   <div className="cover">
                     <CoverArt src={tile.image} seed={tile.seed} title={tile.name} artist={tile.genre} variant="artist" alt={tile.alt || tile.name} />
                   </div>
-                  <span className="roster__name">{tile.name}</span>
+                  <span className="roster__name" lang="en">{tile.name}</span>
                 </LocalLink>
               </Item>
             )
@@ -94,7 +94,7 @@ export default function Roster() {
 
       {cursorOn && (
         <div className={`roster__cursor${hovered ? ' is-active' : ''}`} ref={cursorRef} aria-hidden="true">
-          <span>{hovered}</span>
+          <span lang="en">{hovered}</span>
         </div>
       )}
     </section>

@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import { LANGUAGES, isSupportedLang } from '../config/site.js'
-import { useI18n } from '../i18n/index.jsx'
+import { useI18n, loadLocale } from '../i18n/index.jsx'
 import Icon from './Icon.jsx'
 
 /** Compute the equivalent path in another language (same page). */
@@ -12,12 +12,28 @@ export function swapLang(pathname, nextLang) {
   return '/' + parts.join('/')
 }
 
-export default function LanguageSwitcher() {
-  const { lang, t } = useI18n()
+/**
+ * Returns switchTo(code): loads that language's dictionary, then navigates to
+ * the same page in it — so the page never flashes in English in between.
+ */
+export function useSwitchLanguage() {
+  const { lang } = useI18n()
   const navigate = useNavigate()
   const location = useLocation()
+  return (code) => {
+    if (code === lang) return
+    const go = () => navigate(swapLang(location.pathname, code) + location.search + location.hash)
+    // Navigate even if the chunk fails: the provider retries, English shows meanwhile.
+    loadLocale(code).then(go, go)
+  }
+}
+
+export default function LanguageSwitcher() {
+  const { lang, t } = useI18n()
+  const switchTo = useSwitchLanguage()
   const [open, setOpen] = useState(false)
   const ref = useRef(null)
+  const btnRef = useRef(null)
 
   useEffect(() => {
     function onDoc(e) {
@@ -27,16 +43,24 @@ export default function LanguageSwitcher() {
     return () => document.removeEventListener('mousedown', onDoc)
   }, [])
 
+  function onKeyDown(e) {
+    if (e.key === 'Escape' && open) {
+      setOpen(false)
+      btnRef.current?.focus()
+    }
+  }
+
   const current = LANGUAGES.find((l) => l.code === lang)
 
   function pick(code) {
     setOpen(false)
-    if (code !== lang) navigate(swapLang(location.pathname, code))
+    switchTo(code)
   }
 
   return (
-    <div className="lang" ref={ref}>
+    <div className="lang" ref={ref} onKeyDown={onKeyDown}>
       <button
+        ref={btnRef}
         className="lang__btn"
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="listbox"
@@ -54,6 +78,7 @@ export default function LanguageSwitcher() {
               className={`lang__opt${l.code === lang ? ' is-active' : ''}`}
               role="option"
               aria-selected={l.code === lang}
+              lang={l.code}
               onClick={() => pick(l.code)}
             >
               <span>{l.native}</span>

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import Seo from '../components/Seo.jsx'
 import ArtistCard from '../components/ArtistCard.jsx'
 import CtaBand from '../components/CtaBand.jsx'
@@ -10,6 +11,8 @@ import { breadcrumbSchema, musicGroupSchema } from '../utils/schema.js'
 export default function Artists() {
   const { t, lang } = useI18n()
   const [genre, setGenre] = useState('all')
+  // /artists#slug (from search or the home roster) spotlights that artist.
+  const target = decodeURIComponent(useLocation().hash.slice(1))
   const list = genre === 'all' ? artists : artists.filter((a) => a.genre === genre)
 
   return (
@@ -38,17 +41,17 @@ export default function Artists() {
           <p className="muted" style={{ maxWidth: 720, marginBottom: 30 }}>{t('artistsPage.intro')}</p>
           <div className="filters">
             <span className="filter-group__label">{t('common.genre')}</span>
-            <button className={`chip${genre === 'all' ? ' is-active' : ''}`} onClick={() => setGenre('all')}>{t('common.all')}</button>
+            <button type="button" className={`chip${genre === 'all' ? ' is-active' : ''}`} aria-pressed={genre === 'all'} onClick={() => setGenre('all')}>{t('common.all')}</button>
             {artistGenres.map((g) => (
               <button key={g} className={`chip${genre === g ? ' is-active' : ''}`} onClick={() => setGenre(g)}>{g}</button>
             ))}
           </div>
           {list.length ? (
             <div className="grid grid--4">
-              {list.map((a) => <ArtistCard key={a.slug} artist={a} />)}
+              {list.map((a) => <ArtistCard key={a.slug} artist={a} highlight={a.slug === target} />)}
             </div>
           ) : (
-            <p className="muted">{t('artistsPage.noResults')}</p>
+            <p className="muted" role="status">{t('artistsPage.noResults')}</p>
           )}
         </div>
       </section>

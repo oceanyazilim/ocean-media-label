@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import Seo from '../components/Seo.jsx'
 import Breadcrumb from '../components/Breadcrumb.jsx'
 import Icon from '../components/Icon.jsx'
@@ -6,6 +6,9 @@ import { useI18n } from '../i18n/index.jsx'
 import { LANGUAGES } from '../config/site.js'
 import { releaseGenres } from '../data/releases.js'
 import { breadcrumbSchema } from '../utils/schema.js'
+import { submitForm } from '../utils/submitForm.js'
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
 const EMPTY = {
   artistName: '', legalName: '', email: '', country: '', language: '', role: '',
@@ -18,26 +21,54 @@ export default function Apply() {
   const f = (k) => t(`apply.form.${k}`)
   const [data, setData] = useState(EMPTY)
   const [submitted, setSubmitted] = useState(false)
-  const [error, setError] = useState('')
+  const [errors, setErrors] = useState({})
+  const [status, setStatus] = useState('idle') // 'idle' | 'sending' | 'error'
+  const formRef = useRef(null)
+  const successRef = useRef(null)
 
   const roles = tArr('apply.roles')
 
   function update(e) {
     const { name, value, type, checked } = e.target
     setData((d) => ({ ...d, [name]: type === 'checkbox' ? checked : value }))
+    // Clear a field's error as soon as the visitor starts fixing it.
+    setErrors((prev) => (prev[name] ? { ...prev, [name]: undefined } : prev))
   }
 
-  function onSubmit(e) {
+  function validate() {
+    const next = {}
+    if (!data.artistName.trim()) next.artistName = f('required')
+    if (!data.email.trim()) next.email = f('required')
+    else if (!EMAIL_RE.test(data.email.trim())) next.email = f('invalidEmail')
+    if (!data.consent) next.consent = f('required')
+    return next
+  }
+
+  async function onSubmit(e) {
     e.preventDefault()
-    if (!data.artistName || !data.email || !data.consent) {
-      setError(t('apply.form.required'))
+    if (status === 'sending') return // ignore double submits
+    const next = validate()
+    setErrors(next)
+    const firstInvalid = Object.keys(next)[0]
+    if (firstInvalid) {
+      formRef.current?.elements[firstInvalid]?.focus()
       return
     }
-    setError('')
-    // Front-end only: no backend wired. Replace with a real endpoint later.
-    setSubmitted(true)
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    setStatus('sending')
+    try {
+      await submitForm('apply', data)
+      setStatus('idle')
+      setSubmitted(true)
+    } catch {
+      // Keep everything the visitor typed so they can simply try again.
+      setStatus('error')
+    }
   }
+
+  // Move focus (and the viewport) to the confirmation once it replaces the form.
+  useEffect(() => {
+    if (submitted) successRef.current?.focus()
+  }, [submitted])
 
   return (
     <>
@@ -60,18 +91,19 @@ export default function Apply() {
       <section className="section">
         <div className="container" style={{ maxWidth: 880 }}>
           {submitted ? (
-            <div className="form-success">
+            <div className="form-success" ref={successRef} tabIndex={-1} role="status">
               <span className="card__icon" style={{ margin: '0 auto 14px' }}><Icon name="check" size={22} /></span>
               <h3>{t('apply.success.title')}</h3>
               <p className="muted">{t('apply.success.text')}</p>
-              <button className="btn btn--ghost" onClick={() => { setSubmitted(false); setData(EMPTY) }}>{t('apply.success.again')}</button>
+              <button type="button" className="btn btn--ghost" onClick={() => { setSubmitted(false); setData(EMPTY) }}>{t('apply.success.again')}</button>
             </div>
           ) : (
-            <form className="form" onSubmit={onSubmit} noValidate>
+            <form className="form" onSubmit={onSubmit} noValidate ref={formRef}>
               <div className="form-grid">
                 <div className="field">
                   <label htmlFor="artistName">{f('artistName')} <span className="req">*</span></label>
-                  <input className="input" id="artistName" name="artistName" value={data.artistName} onChange={update} required />
+                  <input className="input" id="artistName" name="artistName" value={data.artistName} onChange={update} required autoComplete="organization" aria-invalid={!!errors.artistName} aria-describedby={errors.artistName ? 'artistName-error' : undefined} />
+                  {errors.artistName && <span className="field__error" id="artistName-error">{errors.artistName}</span>}
                 </div>
                 <div className="field">
                   <label htmlFor="legalName">{f('legalName')} <span className="opt">{f('optional')}</span></label>
@@ -79,7 +111,8 @@ export default function Apply() {
                 </div>
                 <div className="field">
                   <label htmlFor="email">{f('email')} <span className="req">*</span></label>
-                  <input className="input" type="email" id="email" name="email" value={data.email} onChange={update} required />
+                  <input className="input" type="email" id="email" name="email" value={data.email} onChange={update} required autoComplete="email" aria-invalid={!!errors.email} aria-describedby={errors.email ? 'email-error' : undefined} />
+                  {errors.email && <span className="field__error" id="email-error">{errors.email}</span>}
                 </div>
                 <div className="field">
                   <label htmlFor="country">{f('country')}</label>
@@ -118,8 +151,8 @@ export default function Apply() {
                   <label htmlFor="currentDistributor">{f('currentDistributor')}</label>
                   <input className="input" id="currentDistributor" name="currentDistributor" value={data.currentDistributor} onChange={update} />
                 </div>
-                <div className="field field--full">
-                  <label>{f('transferring')}</label>
+                <div className="field field--full" role="radiogroup" aria-labelledby="transferring-label">
+                  <span className="field__label" id="transferring-label">{f('transferring')}</span>
                   <div className="flex gap-16">
                     <label className="checkbox" style={{ alignItems: 'center' }}>
                       <input type="radio" name="transferring" value="yes" checked={data.transferring === 'yes'} onChange={update} /> {f('yes')}
@@ -155,14 +188,19 @@ export default function Apply() {
                 </div>
               </div>
 
-              <label className="checkbox">
-                <input type="checkbox" name="consent" checked={data.consent} onChange={update} required />
-                <span>{f('consent')} <span className="req">*</span></span>
-              </label>
+              <div className="form__consent">
+                <label className="checkbox">
+                  <input type="checkbox" name="consent" checked={data.consent} onChange={update} required aria-invalid={!!errors.consent} aria-describedby={errors.consent ? 'consent-error' : undefined} />
+                  <span>{f('consent')} <span className="req">*</span></span>
+                </label>
+                {errors.consent && <span className="field__error" id="consent-error">{errors.consent}</span>}
+              </div>
 
-              {error && <p style={{ color: '#fca5a5', margin: 0 }}>{error}</p>}
+              {status === 'error' && <p className="form__error" role="alert">{t('common.formError')}</p>}
 
-              <button type="submit" className="btn btn--primary">{f('submit')} <Icon name="arrow" size={18} /></button>
+              <button type="submit" className="btn btn--primary" disabled={status === 'sending'} aria-busy={status === 'sending'}>
+                {status === 'sending' ? t('common.sending') : f('submit')} <Icon name="arrow" size={18} />
+              </button>
             </form>
           )}
         </div>

@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "roster": "Roster",
+    "catalog": "Catalog",
+    "workWith": "Who We Work With",
+    "whoWeAre": "Who We Are",
+    "news": "News"
+  },
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "formError": "Something went wrong and your message was not sent. Please try again, or email us directly.",
+    "sending": "Sending…",
+    "errorTitle": "Something went wrong",
+    "errorText": "This page could not be displayed. Try reloading it.",
+    "reload": "Reload page"
+  },
+  "apply": {
+    "form": {
+      "invalidEmail": "Enter a valid email address"
+    }
+  },
+  "cta": {
+    "findOutMore": "Find Out More",
+    "readArticle": "Read article"
+  },
+  "footer": {
+    "rosterCol": "Roster",
+    "newsroomCol": "Newsroom",
+    "socialCol": "Social",
+    "connectCol": "Connect",
+    "brandsCol": "Our Brands"
+  },
+  "svc": {
+    "music-distribution": {
+      "name": "Release Strategy",
+      "short": "Planning and shaping releases for maximum long-term impact."
+    },
+    "label-services": {
+      "name": "Creative Direction",
+      "short": "Visual identity, storytelling and artistic direction for releases."
+    },
+    "artist-development": {
+      "name": "Artist Development",
+      "short": "Long-term career growth for the next generation of artists."
+    },
+    "rights-management": {
+      "name": "Rights & Publishing Support",
+      "short": "Protecting ownership and unlocking value from catalogs."
+    },
+    "youtube-content-id": {
+      "name": "Brand Partnerships",
+      "short": "Connecting artists and catalogs with brands and culture."
+    },
+    "catalog-management": {
+      "name": "Catalog Management",
+      "short": "Keeping catalogs healthy, organised and discoverable."
+    },
+    "catalog-transfer": {
+      "name": "Data & Growth Insights",
+      "short": "Audience and performance insight that drives decisions."
+    },
+    "marketing-playlisting": {
+      "name": "Marketing & Promotion",
+      "short": "Genre-aware campaigns that build real audiences."
+    },
+    "royalty-reporting": {
+      "name": "Royalty & Reporting",
+      "short": "Clear, transparent reporting on catalog performance."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Independent Music Label",
+      "title": "Shaping the next generation of music.",
+      "subtitle": "An independent music label building long-term creative partnerships with artists, producers and rights holders."
+    },
+    "rosterMosaic": {
+      "label": "Our Roster",
+      "title": "The artists, producers & labels we work with",
+      "text": "We build long-term creative partnerships with a diverse community of artists, producers, labels and rights holders across genres and territories.",
+      "brand": "Music Label"
+    },
+    "expertise": {
+      "eyebrow": "What We Do",
+      "title": "Our Expertise",
+      "text1": "Ocean Media supports the world’s music makers and rights-holders at every stage of their journey — distribution, rights management, catalog strategy and audience growth under one roof.",
+      "text2": "These combined areas of expertise help artists, labels and catalogs build long-term value in a constantly evolving global music landscape."
+    },
+    "servicesOverview": {
+      "eyebrow": "Services",
+      "title": "Label services for artists, catalogs & creative teams.",
+      "text": "From release strategy and creative direction to catalog growth and brand partnerships — everything an independent label needs to help music travel further.",
+      "cta": "View All Services"
+    },
+    "whoweare": {
+      "eyebrow": "Who We Are",
+      "title": "An independent label built for the next generation.",
+      "text1": "We are a music label and creative company working with artists, producers and catalog owners across genres.",
+      "text2": "Our focus is building long-term value through releases, storytelling, promotion and a global-facing creative strategy."
+    },
+    "workWith": {
+      "title": "Who We Work With",
+      "intro": "We build long-term creative partnerships across the music ecosystem — from artists and producers to labels and rights holders.",
+      "items": [
+        {
+          "label": "Artists",
+          "text": "We support artists with release strategy, creative direction and long-term career growth."
+        },
+        {
+          "label": "Producers",
+          "text": "We work with producers to build catalogs, collaborations and new creative opportunities."
+        },
+        {
+          "label": "Labels",
+          "text": "We partner with independent labels to expand their catalogs and strengthen their market presence."
+        },
+        {
+          "label": "Rights Holders",
+          "text": "We help rights holders unlock long-term value from music catalogs and publishing assets."
+        }
+      ]
+    },
+    "globalOffices": {
+      "eyebrow": "Location",
+      "worldwide": "Worldwide",
+      "globalServices": "Global Services",
+      "hint": "Drag to rotate · hover a marker · click for details",
+      "selectPrompt": "Select a location on the globe to see office details.",
+      "types": {
+        "headOffice": "Head Office",
+        "partnerOffice": "Partner Office",
+        "businessNetwork": "Business Network",
+        "creativeNetwork": "Creative Network",
+        "musicNetwork": "Music Network",
+        "regionalHub": "Regional Hub"
+      },
+      "offices": {
+        "istanbul": {
+          "country": "Türkiye",
+          "description": "Strategic management and regional operations."
+        },
+        "london": {
+          "country": "United Kingdom",
+          "description": "European partnerships and business development."
+        },
+        "newYork": {
+          "country": "United States",
+          "description": "International label and media relations."
+        },
+        "berlin": {
+          "country": "Germany",
+          "description": "European creative and catalog partnerships."
+        },
+        "paris": {
+          "country": "France",
+          "description": "Francophone market and sync licensing."
+        },
+        "saoPaulo": {
+          "country": "Brazil",
+          "description": "Brazilian funk and electronic music connections."
+        },
+        "tokyo": {
+          "country": "Japan",
+          "description": "APAC distribution and catalog development."
+        },
+        "dubai": {
+          "country": "United Arab Emirates",
+          "description": "MENA partnerships and live events."
+        },
+        "mumbai": {
+          "country": "India",
+          "description": "South Asian catalog and film music."
+        }
+      }
+    },
+    "news": {
+      "eyebrow": "Newsroom",
+      "title": "Our Latest News",
+      "seeAll": "See All Articles",
+      "items": [
+        {
+          "category": "New Signing",
+          "date": "Jun 2026",
+          "readingTime": "3 min read",
+          "title": "Ocean Media Signs Three New Artists to the Roster",
+          "excerpt": "Our growing roster welcomes new voices across phonk, indie and electronic as the label expands its creative family."
+        },
+        {
+          "category": "Catalog",
+          "date": "May 2026",
+          "readingTime": "5 min read",
+          "title": "Catalog Highlights: The Releases Defining 2026",
+          "excerpt": "A look at the standout releases and campaigns shaping our catalog and our artists’ momentum this year."
+        },
+        {
+          "category": "Artist Story",
+          "date": "Apr 2026",
+          "readingTime": "4 min read",
+          "title": "Behind the Release: Building an Artist’s Story",
+          "excerpt": "How creative direction, promotion and long-term strategy come together behind an Ocean Media release."
+        }
+      ]
+    }
+  }
+}

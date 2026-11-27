@@ -15,8 +15,3 @@ export default function Logo({ light = false, className = '' }) {
     />
   )
 }
-
-// Backwards-compatible named export (used by Footer); always white variant.
-export function LogoMark({ className = '' }) {
-  return <img src={whiteLogo} alt="Ocean Media" className={`brand__logo ${className}`} width="148" height="60" decoding="async" />
-}

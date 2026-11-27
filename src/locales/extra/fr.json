@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "roster": "Roster",
+    "catalog": "Catalogue",
+    "workWith": "Avec qui nous travaillons",
+    "whoWeAre": "Qui nous sommes",
+    "news": "Actualités"
+  },
+  "common": {
+    "search": "Rechercher",
+    "noResults": "Aucun résultat",
+    "formError": "Une erreur s’est produite et votre message n’a pas été envoyé. Veuillez réessayer ou nous écrire directement par e-mail.",
+    "sending": "Envoi en cours…",
+    "errorTitle": "Une erreur s’est produite",
+    "errorText": "Cette page n’a pas pu s’afficher. Essayez de la recharger.",
+    "reload": "Recharger la page"
+  },
+  "apply": {
+    "form": {
+      "invalidEmail": "Saisissez une adresse e-mail valide"
+    }
+  },
+  "cta": {
+    "findOutMore": "En savoir plus",
+    "readArticle": "Lire l’article"
+  },
+  "footer": {
+    "rosterCol": "Roster",
+    "newsroomCol": "Actualités",
+    "socialCol": "Réseaux",
+    "connectCol": "Contact",
+    "brandsCol": "Nos marques"
+  },
+  "svc": {
+    "music-distribution": {
+      "name": "Distribution Musicale",
+      "short": "Diffusez votre musique sur les grandes plateformes numériques du monde."
+    },
+    "label-services": {
+      "name": "Services Label",
+      "short": "Soutien opérationnel pour les labels gérant plusieurs artistes."
+    },
+    "artist-development": {
+      "name": "Développement d’Artistes",
+      "short": "Stratégie à long terme pour bâtir une carrière artistique."
+    },
+    "rights-management": {
+      "name": "Gestion des Droits",
+      "short": "Protégez la propriété et clarifiez les droits de votre catalogue."
+    },
+    "youtube-content-id": {
+      "name": "YouTube Content ID",
+      "short": "Enregistrez des actifs et gérez les revendications sur les plateformes vidéo."
+    },
+    "catalog-management": {
+      "name": "Gestion de Catalogue",
+      "short": "Gardez votre catalogue propre, organisé et facile à découvrir."
+    },
+    "catalog-transfer": {
+      "name": "Transfert de Catalogue",
+      "short": "Déplacez votre catalogue vers Ocean Media sans perdre le contrôle."
+    },
+    "marketing-playlisting": {
+      "name": "Marketing & Playlists",
+      "short": "Campagnes ciblées par genre et préparation des pitchs de playlists."
+    },
+    "royalty-reporting": {
+      "name": "Rapports de Redevances",
+      "short": "Rapports transparents et analyse de la performance du catalogue."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Label de musique indépendant",
+      "title": "Façonner la nouvelle génération de la musique.",
+      "subtitle": "Un label de musique indépendant qui construit des partenariats créatifs durables avec des artistes, des producteurs et des ayants droit."
+    },
+    "rosterMosaic": {
+      "label": "Notre roster",
+      "title": "Les artistes, producteurs et labels avec qui nous travaillons",
+      "text": "Nous construisons des partenariats créatifs durables avec une communauté variée d’artistes, de producteurs, de labels et d’ayants droit, à travers les genres et les territoires.",
+      "brand": "Label de musique"
+    },
+    "expertise": {
+      "eyebrow": "Ce que nous faisons",
+      "title": "Notre expertise",
+      "text1": "Ocean Media accompagne les créateurs de musique et les ayants droit du monde entier à chaque étape de leur parcours — distribution, gestion des droits, stratégie de catalogue et croissance d’audience sous un même toit.",
+      "text2": "Ces domaines d’expertise combinés aident les artistes, les labels et les catalogues à construire une valeur durable dans un paysage musical mondial en constante évolution."
+    },
+    "servicesOverview": {
+      "eyebrow": "Services",
+      "title": "Des services de label pour les artistes, les catalogues et les équipes créatives.",
+      "text": "De la stratégie de sortie à la direction créative, jusqu’à la croissance du catalogue et aux partenariats de marque — tout ce dont un label indépendant a besoin pour faire voyager la musique plus loin.",
+      "cta": "Voir tous les services"
+    },
+    "whoweare": {
+      "eyebrow": "Qui nous sommes",
+      "title": "Un label indépendant conçu pour la nouvelle génération.",
+      "text1": "Nous sommes un label de musique et une société créative qui travaille avec des artistes, des producteurs et des propriétaires de catalogues, tous genres confondus.",
+      "text2": "Notre objectif est de créer une valeur durable grâce aux sorties, au storytelling, à la promotion et à une stratégie créative tournée vers le monde."
+    },
+    "workWith": {
+      "title": "Avec qui nous travaillons",
+      "intro": "Nous construisons des partenariats créatifs durables dans tout l’écosystème musical — des artistes et producteurs aux labels et ayants droit.",
+      "items": [
+        {
+          "label": "Artistes",
+          "text": "Nous accompagnons les artistes avec une stratégie de sortie, une direction créative et une croissance de carrière à long terme."
+        },
+        {
+          "label": "Producteurs",
+          "text": "Nous travaillons avec les producteurs pour construire des catalogues, des collaborations et de nouvelles opportunités créatives."
+        },
+        {
+          "label": "Labels",
+          "text": "Nous nous associons à des labels indépendants pour développer leurs catalogues et renforcer leur présence sur le marché."
+        },
+        {
+          "label": "Ayants droit",
+          "text": "Nous aidons les ayants droit à libérer une valeur durable de leurs catalogues musicaux et de leurs actifs d’édition."
+        }
+      ]
+    },
+    "globalOffices": {
+      "eyebrow": "Emplacement",
+      "worldwide": "Monde entier",
+      "globalServices": "Services mondiaux",
+      "hint": "Faites glisser pour tourner · survolez un marqueur · cliquez pour les détails",
+      "selectPrompt": "Sélectionnez un emplacement sur le globe pour voir les détails du bureau.",
+      "types": {
+        "headOffice": "Siège",
+        "partnerOffice": "Bureau partenaire",
+        "businessNetwork": "Réseau d’affaires",
+        "creativeNetwork": "Réseau créatif",
+        "musicNetwork": "Réseau musical",
+        "regionalHub": "Hub régional"
+      },
+      "offices": {
+        "istanbul": {
+          "country": "Turquie",
+          "description": "Gestion stratégique et opérations régionales."
+        },
+        "london": {
+          "country": "Royaume-Uni",
+          "description": "Partenariats européens et développement commercial."
+        },
+        "newYork": {
+          "country": "États-Unis",
+          "description": "Relations internationales avec labels et médias."
+        },
+        "berlin": {
+          "country": "Allemagne",
+          "description": "Partenariats créatifs et de catalogue en Europe."
+        },
+        "paris": {
+          "country": "France",
+          "description": "Marché francophone et licences de synchronisation."
+        },
+        "saoPaulo": {
+          "country": "Brésil",
+          "description": "Connexions funk brésilien et musique électronique."
+        },
+        "tokyo": {
+          "country": "Japon",
+          "description": "Distribution APAC et développement de catalogue."
+        },
+        "dubai": {
+          "country": "Émirats arabes unis",
+          "description": "Partenariats MENA et événements live."
+        },
+        "mumbai": {
+          "country": "Inde",
+          "description": "Catalogue sud-asiatique et musique de film."
+        }
+      }
+    },
+    "news": {
+      "eyebrow": "Actualités",
+      "title": "Nos dernières actualités",
+      "seeAll": "Voir tous les articles",
+      "items": [
+        {
+          "category": "Nouvelle signature",
+          "date": "Juin 2026",
+          "readingTime": "3 min de lecture",
+          "title": "Ocean Media signe trois nouveaux artistes",
+          "excerpt": "Notre roster grandissant accueille de nouvelles voix en phonk, indie et électronique à mesure que le label élargit sa famille créative."
+        },
+        {
+          "category": "Catalogue",
+          "date": "Mai 2026",
+          "readingTime": "5 min de lecture",
+          "title": "Temps forts du catalogue : les sorties qui définissent 2026",
+          "excerpt": "Un aperçu des sorties et campagnes marquantes qui façonnent notre catalogue et l’élan de nos artistes cette année."
+        },
+        {
+          "category": "Histoire d’artiste",
+          "date": "Avr 2026",
+          "readingTime": "4 min de lecture",
+          "title": "Derrière la sortie : construire l’histoire d’un artiste",
+          "excerpt": "Comment la direction créative, la promotion et la stratégie à long terme se réunissent derrière une sortie Ocean Media."
+        }
+      ]
+    }
+  }
+}

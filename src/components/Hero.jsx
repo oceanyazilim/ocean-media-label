@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
-import { useScroll, useTransform } from 'framer-motion'
+import { useScroll, useTransform, useReducedMotion } from 'framer-motion'
 import CoverArt from './CoverArt.jsx'
 import LocalLink from './LocalLink.jsx'
 import Magnetic from './Magnetic.jsx'
@@ -13,6 +13,8 @@ export default function Hero({ slides = [] }) {
   const { t } = useI18n()
   const ref = useRef(null)
   const [i, setI] = useState(0)
+  const [paused, setPaused] = useState(false)
+  const reduceMotion = useReducedMotion()
   const count = slides.length || 1
   const to = useCallback((n) => setI(((n % count) + count) % count), [count])
 
@@ -22,16 +24,28 @@ export default function Hero({ slides = [] }) {
   const contentY = useTransform(scrollYProgress, [0, 1], [0, -70])
   const contentOpacity = useTransform(scrollYProgress, [0, 0.7], [1, 0])
 
+  // Auto-advance — held while the hero is hovered or holds keyboard focus, and
+  // off entirely for reduced-motion users. Restarts after a manual change.
   useEffect(() => {
-    if (count < 2) return
+    if (count < 2 || paused || reduceMotion) return
     const id = setInterval(() => setI((v) => (v + 1) % count), 6500)
     return () => clearInterval(id)
-  }, [count])
+  }, [count, paused, reduceMotion, i])
 
   const current = slides[i] || {}
 
   return (
-    <section className="hero" id="hero" ref={ref} aria-roledescription="carousel" aria-label="Featured artists">
+    <section
+      className="hero"
+      id="hero"
+      ref={ref}
+      aria-roledescription="carousel"
+      aria-label="Featured artists"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
+    >
       <motion.div className="hero__slides" style={{ y: bgY, scale: bgScale }}>
         {slides.map((s, idx) => (
           <motion.div
@@ -42,7 +56,7 @@ export default function Hero({ slides = [] }) {
             transition={{ duration: 7, ease: 'linear' }}
           >
             <div className="cover">
-              <CoverArt src={s.image} seed={s.seed} title={s.name} artist={s.genre} variant="artist" alt="" />
+              <CoverArt src={s.image} seed={s.seed} title={s.name} artist={s.genre} variant="artist" alt="" priority={idx === 0} />
             </div>
           </motion.div>
         ))}
@@ -73,7 +87,7 @@ export default function Hero({ slides = [] }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.7, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
       >
-        <img src={heroSlogan} alt="Navigating the future of music" className="hero__slogan-img" />
+        <img src={heroSlogan} alt="" className="hero__slogan-img" />
       </motion.div>
 
       {current.name && (
@@ -86,7 +100,7 @@ export default function Hero({ slides = [] }) {
       {count > 1 && (
         <motion.div
           className="hero__dots"
-          role="tablist"
+          role="group"
           aria-label="Choose slide"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -97,7 +111,7 @@ export default function Hero({ slides = [] }) {
               key={s.slug || idx}
               className={idx === i ? 'is-active' : ''}
               aria-label={`Go to ${s.name || `slide ${idx + 1}`}`}
-              aria-selected={idx === i}
+              aria-current={idx === i ? 'true' : undefined}
               onClick={() => to(idx)}
             />
           ))}

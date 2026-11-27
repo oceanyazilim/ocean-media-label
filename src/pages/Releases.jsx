@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react'
+import { useLocation } from 'react-router-dom'
 import Seo from '../components/Seo.jsx'
 import ReleaseCard from '../components/ReleaseCard.jsx'
 import CtaBand from '../components/CtaBand.jsx'
@@ -12,6 +13,8 @@ export default function Releases() {
   const [genre, setGenre] = useState('all')
   const [year, setYear] = useState('all')
   const [type, setType] = useState('all')
+  // /releases#slug (from search) spotlights that release.
+  const target = decodeURIComponent(useLocation().hash.slice(1))
 
   const list = useMemo(
     () =>
@@ -50,21 +53,21 @@ export default function Releases() {
           <div className="filters" style={{ flexDirection: 'column', alignItems: 'flex-start', gap: 14 }}>
             <div className="filter-group">
               <span className="filter-group__label">{t('common.genre')}</span>
-              <button className={`chip${genre === 'all' ? ' is-active' : ''}`} onClick={() => setGenre('all')}>{t('common.all')}</button>
+              <button type="button" className={`chip${genre === 'all' ? ' is-active' : ''}`} aria-pressed={genre === 'all'} onClick={() => setGenre('all')}>{t('common.all')}</button>
               {releaseGenres.map((g) => (
                 <button key={g} className={`chip${genre === g ? ' is-active' : ''}`} onClick={() => setGenre(g)}>{g}</button>
               ))}
             </div>
             <div className="filter-group">
               <span className="filter-group__label">{t('common.year')}</span>
-              <button className={`chip${year === 'all' ? ' is-active' : ''}`} onClick={() => setYear('all')}>{t('common.all')}</button>
+              <button type="button" className={`chip${year === 'all' ? ' is-active' : ''}`} aria-pressed={year === 'all'} onClick={() => setYear('all')}>{t('common.all')}</button>
               {releaseYears.map((y) => (
                 <button key={y} className={`chip${String(year) === String(y) ? ' is-active' : ''}`} onClick={() => setYear(y)}>{y}</button>
               ))}
             </div>
             <div className="filter-group">
               <span className="filter-group__label">{t('common.type')}</span>
-              <button className={`chip${type === 'all' ? ' is-active' : ''}`} onClick={() => setType('all')}>{t('common.all')}</button>
+              <button type="button" className={`chip${type === 'all' ? ' is-active' : ''}`} aria-pressed={type === 'all'} onClick={() => setType('all')}>{t('common.all')}</button>
               {releaseTypes.map((ty) => (
                 <button key={ty} className={`chip${type === ty ? ' is-active' : ''}`} onClick={() => setType(ty)}>{ty}</button>
               ))}
@@ -73,10 +76,10 @@ export default function Releases() {
 
           {list.length ? (
             <div className="grid grid--cards" style={{ marginTop: 12 }}>
-              {list.map((r) => <ReleaseCard key={r.slug} release={r} />)}
+              {list.map((r) => <ReleaseCard key={r.slug} release={r} highlight={r.slug === target} />)}
             </div>
           ) : (
-            <p className="muted">{t('releasesPage.noResults')}</p>
+            <p className="muted" role="status">{t('releasesPage.noResults')}</p>
           )}
         </div>
       </section>

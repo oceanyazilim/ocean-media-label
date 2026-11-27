@@ -8,14 +8,12 @@ export default function NotFound() {
   return (
     <>
       <Seo slug="404" title={`${t('notFound.code')} — ${t('common.notFoundShort')} | Ocean Media`} description={t('notFound.text')} noindex />
-      <section className="hero bg-grid" style={{ minHeight: '70vh', display: 'grid', placeItems: 'center', textAlign: 'center' }}>
-        <div className="container hero__inner" style={{ margin: '0 auto' }}>
-          <div className="gradient-text" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'clamp(5rem, 18vw, 11rem)', lineHeight: 1 }}>
-            {t('notFound.code')}
-          </div>
-          <h1 style={{ fontSize: 'clamp(1.6rem, 4vw, 2.6rem)' }}>{t('notFound.title')}</h1>
-          <p className="hero__sub" style={{ marginInline: 'auto' }}>{t('notFound.text')}</p>
-          <div className="cta-row" style={{ justifyContent: 'center' }}>
+      <section className="page-hero notfound">
+        <div className="container page-hero__inner">
+          <div className="notfound__code" aria-hidden="true">{t('notFound.code')}</div>
+          <h1>{t('notFound.title')}</h1>
+          <p>{t('notFound.text')}</p>
+          <div className="cta-row">
             <LocalLink to="" className="btn btn--primary">{t('notFound.cta')} <Icon name="arrow" size={18} /></LocalLink>
           </div>
         </div>

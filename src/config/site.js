@@ -21,6 +21,14 @@ export const CONTACT = {
   press: 'press@example.com',
 }
 
+// Where the forms are delivered. Each value is a URL that accepts a JSON POST
+// (your own API route, or a form service such as Formspree / Basin / Getform).
+// EMPTY = the form is not delivered anywhere yet — see utils/submitForm.js.
+export const FORM_ENDPOINTS = {
+  apply: '',
+  contact: '',
+}
+
 export const SOCIAL = {
   instagram: 'https://instagram.com/',
   youtube: 'https://youtube.com/',

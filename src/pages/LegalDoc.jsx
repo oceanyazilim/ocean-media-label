@@ -41,7 +41,7 @@ export default function LegalDoc() {
 
       <section className="section">
         <div className="container">
-          <div className="split" style={{ alignItems: 'start', gridTemplateColumns: '0.28fr 0.72fr' }}>
+          <div className="split split--toc">
             <nav className="toc" aria-label={t('legalPage.tableOfContents')}>
               <h4 style={{ fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.12em', color: 'var(--muted-2)' }}>{t('legalPage.tableOfContents')}</h4>
               {doc.sections.map((s) => (
@@ -64,11 +64,11 @@ export default function LegalDoc() {
                   <div className="form-grid">
                     {doc.claimFields.map((field, i) => (
                       <div className={`field${field.toLowerCase().includes('description') ? ' field--full' : ''}`} key={i}>
-                        <label>{field}</label>
+                        <label htmlFor={`claim-${i}`}>{field}</label>
                         {field.toLowerCase().includes('description') ? (
-                          <textarea className="textarea" />
+                          <textarea className="textarea" id={`claim-${i}`} name={`claim-${i}`} />
                         ) : (
-                          <input className="input" />
+                          <input className="input" id={`claim-${i}`} name={`claim-${i}`} />
                         )}
                       </div>
                     ))}

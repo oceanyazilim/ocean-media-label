@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "roster": "Sanatçılar",
+    "catalog": "Katalog",
+    "workWith": "Kimlerle Çalışıyoruz",
+    "whoWeAre": "Biz Kimiz",
+    "news": "Haberler"
+  },
+  "common": {
+    "search": "Ara",
+    "noResults": "Sonuç bulunamadı",
+    "formError": "Bir sorun oluştu ve mesajınız gönderilemedi. Lütfen tekrar deneyin veya bize doğrudan e-posta gönderin.",
+    "sending": "Gönderiliyor…",
+    "errorTitle": "Bir şeyler ters gitti",
+    "errorText": "Bu sayfa görüntülenemedi. Sayfayı yeniden yüklemeyi deneyin.",
+    "reload": "Sayfayı yenile"
+  },
+  "apply": {
+    "form": {
+      "invalidEmail": "Geçerli bir e-posta adresi girin"
+    }
+  },
+  "cta": {
+    "findOutMore": "Daha Fazlası",
+    "readArticle": "Makaleyi oku"
+  },
+  "footer": {
+    "rosterCol": "Roster",
+    "newsroomCol": "Haber Odası",
+    "socialCol": "Sosyal",
+    "connectCol": "Bağlantı",
+    "brandsCol": "Markalarımız"
+  },
+  "svc": {
+    "music-distribution": {
+      "name": "Yayın Stratejisi",
+      "short": "Yayınları uzun vadeli en yüksek etki için planlama ve şekillendirme."
+    },
+    "label-services": {
+      "name": "Kreatif Yönlendirme",
+      "short": "Yayınlar için görsel kimlik, hikâye anlatımı ve sanatsal yönetim."
+    },
+    "artist-development": {
+      "name": "Sanatçı Geliştirme",
+      "short": "Yeni nesil sanatçılar için uzun vadeli kariyer büyümesi."
+    },
+    "rights-management": {
+      "name": "Hak ve Yayıncılık Desteği",
+      "short": "Sahipliği koruma ve kataloglardan değer üretme."
+    },
+    "youtube-content-id": {
+      "name": "Marka İş Birlikleri",
+      "short": "Sanatçıları ve katalogları markalar ve kültürle buluşturma."
+    },
+    "catalog-management": {
+      "name": "Katalog Yönetimi",
+      "short": "Katalogları sağlıklı, düzenli ve keşfedilebilir tutma."
+    },
+    "catalog-transfer": {
+      "name": "Veri ve Büyüme Analizleri",
+      "short": "Kararları yönlendiren dinleyici ve performans içgörüsü."
+    },
+    "marketing-playlisting": {
+      "name": "Pazarlama ve Tanıtım",
+      "short": "Gerçek kitleler oluşturan, türe duyarlı kampanyalar."
+    },
+    "royalty-reporting": {
+      "name": "Telif ve Raporlama",
+      "short": "Katalog performansı üzerine net, şeffaf raporlama."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Bağımsız Plak Şirketi",
+      "title": "Müziğin yeni neslini şekillendiriyoruz.",
+      "subtitle": "Sanatçılar, prodüktörler ve hak sahipleriyle uzun vadeli yaratıcı ortaklıklar kuran bağımsız bir plak şirketi."
+    },
+    "rosterMosaic": {
+      "label": "Sanatçılarımız",
+      "title": "Birlikte çalıştığımız sanatçılar, prodüktörler ve label’lar",
+      "text": "Türler ve ülkeler genelinde sanatçılar, prodüktörler, label’lar ve hak sahiplerinden oluşan geniş bir toplulukla uzun vadeli yaratıcı ortaklıklar kuruyoruz.",
+      "brand": "Plak Şirketi"
+    },
+    "expertise": {
+      "eyebrow": "Ne Yapıyoruz",
+      "title": "Uzmanlığımız",
+      "text1": "Ocean Media, dünyanın müzik üreticilerini ve hak sahiplerini yolculuklarının her aşamasında destekler — dağıtım, hak yönetimi, katalog stratejisi ve dinleyici büyümesi tek çatı altında.",
+      "text2": "Bir araya gelen bu uzmanlık alanları; sanatçıların, plak şirketlerinin ve katalogların sürekli değişen küresel müzik ortamında uzun vadeli değer inşa etmesine yardımcı olur."
+    },
+    "servicesOverview": {
+      "eyebrow": "Hizmetlerimiz",
+      "title": "Sanatçılar, kataloglar ve yaratıcı ekipler için label hizmetleri.",
+      "text": "Yayın stratejisi ve kreatif yönlendirmeden katalog büyümesi ve marka iş birliklerine kadar — bağımsız bir plak şirketinin müziği daha ileriye taşımak için ihtiyaç duyduğu her şey.",
+      "cta": "Tüm Hizmetleri Gör"
+    },
+    "whoweare": {
+      "eyebrow": "Biz Kimiz",
+      "title": "Yeni nesil için kurulmuş bağımsız bir plak şirketi.",
+      "text1": "Farklı türlerden sanatçılar, prodüktörler ve katalog sahipleriyle çalışan bir plak şirketi ve kreatif müzik şirketiyiz.",
+      "text2": "Odağımız; yayınlar, hikâye anlatımı, tanıtım ve global odaklı kreatif stratejiyle uzun vadeli değer yaratmaktır."
+    },
+    "workWith": {
+      "title": "Kimlerle Çalışıyoruz",
+      "intro": "Müzik ekosistemi genelinde uzun vadeli yaratıcı ortaklıklar kuruyoruz — sanatçılardan ve prodüktörlerden label’lara ve hak sahiplerine kadar.",
+      "items": [
+        {
+          "label": "Sanatçılar",
+          "text": "Sanatçıları yayın stratejisi, kreatif yönlendirme ve uzun vadeli kariyer büyümesiyle destekliyoruz."
+        },
+        {
+          "label": "Prodüktörler",
+          "text": "Prodüktörlerle katalog, iş birlikleri ve yeni kreatif fırsatlar oluşturmak için çalışıyoruz."
+        },
+        {
+          "label": "Label’lar",
+          "text": "Bağımsız label’larla kataloglarını büyütmek ve pazardaki varlıklarını güçlendirmek için çalışıyoruz."
+        },
+        {
+          "label": "Hak Sahipleri",
+          "text": "Hak sahiplerinin müzik katalogları ve yayıncılık varlıklarından uzun vadeli değer üretmesine yardımcı oluyoruz."
+        }
+      ]
+    },
+    "globalOffices": {
+      "eyebrow": "Lokasyon",
+      "worldwide": "Dünya Geneli",
+      "globalServices": "Küresel Hizmetler",
+      "hint": "Döndürmek için sürükle · marker üzerine gel · detay için tıkla",
+      "selectPrompt": "Ofis detaylarını görmek için küre üzerinde bir konum seç.",
+      "types": {
+        "headOffice": "Genel Merkez",
+        "partnerOffice": "Partner Ofis",
+        "businessNetwork": "İş Ağı",
+        "creativeNetwork": "Kreatif Ağ",
+        "musicNetwork": "Müzik Ağı",
+        "regionalHub": "Bölgesel Merkez"
+      },
+      "offices": {
+        "istanbul": {
+          "country": "Türkiye",
+          "description": "Stratejik yönetim ve bölgesel operasyonlar."
+        },
+        "london": {
+          "country": "Birleşik Krallık",
+          "description": "Avrupa ortaklıkları ve iş geliştirme."
+        },
+        "newYork": {
+          "country": "Amerika Birleşik Devletleri",
+          "description": "Uluslararası label ve medya ilişkileri."
+        },
+        "berlin": {
+          "country": "Almanya",
+          "description": "Avrupa kreatif ve katalog ortaklıkları."
+        },
+        "paris": {
+          "country": "Fransa",
+          "description": "Frankofon pazarı ve senkron lisanslama."
+        },
+        "saoPaulo": {
+          "country": "Brezilya",
+          "description": "Brezilya funk ve elektronik müzik bağlantıları."
+        },
+        "tokyo": {
+          "country": "Japonya",
+          "description": "APAC dağıtımı ve katalog geliştirme."
+        },
+        "dubai": {
+          "country": "Birleşik Arap Emirlikleri",
+          "description": "MENA ortaklıkları ve canlı etkinlikler."
+        },
+        "mumbai": {
+          "country": "Hindistan",
+          "description": "Güney Asya kataloğu ve film müziği."
+        }
+      }
+    },
+    "news": {
+      "eyebrow": "Haber Odası",
+      "title": "Son Haberlerimiz",
+      "seeAll": "Tüm Haberleri Gör",
+      "items": [
+        {
+          "category": "Yeni İmza",
+          "date": "Haz 2026",
+          "readingTime": "3 dk okuma",
+          "title": "Ocean Media Roster’ına Üç Yeni Sanatçı Kattı",
+          "excerpt": "Büyüyen roster’ımız; phonk, indie ve elektronik türlerinden yeni sesleri yaratıcı ailemize katıyor."
+        },
+        {
+          "category": "Katalog",
+          "date": "May 2026",
+          "readingTime": "5 dk okuma",
+          "title": "Katalogdan Öne Çıkanlar: 2026’ya Yön Veren Yayınlar",
+          "excerpt": "Bu yıl kataloğumuzu ve sanatçılarımızın ivmesini şekillendiren öne çıkan yayınlara ve kampanyalara bir bakış."
+        },
+        {
+          "category": "Sanatçı Hikâyesi",
+          "date": "Nis 2026",
+          "readingTime": "4 dk okuma",
+          "title": "Yayının Arkasında: Bir Sanatçının Hikâyesini Kurmak",
+          "excerpt": "Kreatif yönlendirme, tanıtım ve uzun vadeli stratejinin bir Ocean Media yayınının arkasında nasıl bir araya geldiği."
+        }
+      ]
+    }
+  }
+}

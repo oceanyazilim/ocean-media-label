@@ -12,12 +12,30 @@ import { useEffect, lazy, Suspense } from 'react'
 // the initial bundle or any non-home route.
 const InternationalPresence = lazy(() => import('../components/InternationalPresence.jsx'))
 import { useI18n } from '../i18n/index.jsx'
+import { useNearViewport } from '../utils/useNearViewport.js'
 import { artists } from '../data/artists.js'
 import { organizationSchema, websiteSchema } from '../utils/schema.js'
+
+// Stand-in for the globe section with the same box (classes) as the real one,
+// so swapping it in causes no layout shift and the scene stack stays intact.
+function GlobePlaceholder({ innerRef }) {
+  return (
+    <section className="section intl global-offices" ref={innerRef} aria-hidden="true">
+      <div className="container container-wide go__inner">
+        <div className="go__layout">
+          <div className="go__stage" />
+          <div className="go__cardslot" />
+        </div>
+      </div>
+    </section>
+  )
+}
 
 export default function Home() {
   const { t } = useI18n()
   const heroSlides = artists.slice(0, 4)
+  // three.js is ~850 kB: only fetch it once the visitor is a screen away.
+  const [globeRef, globeNear] = useNearViewport('100% 0px')
 
   // Enable full-screen scroll-snap scenes on the home page (desktop only — see CSS).
   useEffect(() => {
@@ -60,11 +78,15 @@ export default function Home() {
       />
 
       {/* 6. OUR INTERNATIONAL PRESENCE — interactive R3F globe (lazy + isolated) */}
-      <SectionBoundary fallback={<section className="section" style={{ minHeight: '40vh' }} aria-hidden="true" />}>
-        <Suspense fallback={<section className="section" style={{ minHeight: '70vh' }} aria-hidden="true" />}>
-          <InternationalPresence />
-        </Suspense>
-      </SectionBoundary>
+      {globeNear ? (
+        <SectionBoundary fallback={<section className="section" style={{ minHeight: '40vh' }} aria-hidden="true" />}>
+          <Suspense fallback={<GlobePlaceholder />}>
+            <InternationalPresence />
+          </Suspense>
+        </SectionBoundary>
+      ) : (
+        <GlobePlaceholder innerRef={globeRef} />
+      )}
 
       {/* 7. OUR LATEST NEWS */}
       <News />

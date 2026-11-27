@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "roster": "Roster",
+    "catalog": "Katalog",
+    "workWith": "Mit wem wir arbeiten",
+    "whoWeAre": "Wer wir sind",
+    "news": "News"
+  },
+  "common": {
+    "search": "Suche",
+    "noResults": "Keine Ergebnisse",
+    "formError": "Etwas ist schiefgelaufen und Ihre Nachricht wurde nicht gesendet. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt per E-Mail.",
+    "sending": "Wird gesendet…",
+    "errorTitle": "Etwas ist schiefgelaufen",
+    "errorText": "Diese Seite konnte nicht angezeigt werden. Bitte laden Sie sie neu.",
+    "reload": "Seite neu laden"
+  },
+  "apply": {
+    "form": {
+      "invalidEmail": "Bitte eine gültige E-Mail-Adresse eingeben"
+    }
+  },
+  "cta": {
+    "findOutMore": "Mehr erfahren",
+    "readArticle": "Artikel lesen"
+  },
+  "footer": {
+    "rosterCol": "Roster",
+    "newsroomCol": "Newsroom",
+    "socialCol": "Social",
+    "connectCol": "Kontakt",
+    "brandsCol": "Unsere Marken"
+  },
+  "svc": {
+    "music-distribution": {
+      "name": "Musikvertrieb",
+      "short": "Bringen Sie Ihre Musik weltweit auf große digitale Plattformen."
+    },
+    "label-services": {
+      "name": "Label-Services",
+      "short": "Operative Unterstützung für Labels, die mehrere Künstler verwalten."
+    },
+    "artist-development": {
+      "name": "Künstlerentwicklung",
+      "short": "Langfristige Strategie für den Aufbau einer Künstlerkarriere."
+    },
+    "rights-management": {
+      "name": "Rechteverwaltung",
+      "short": "Schützen Sie Eigentum und klären Sie Rechte in Ihrem Katalog."
+    },
+    "youtube-content-id": {
+      "name": "YouTube Content ID",
+      "short": "Assets registrieren und Ansprüche auf Videoplattformen verwalten."
+    },
+    "catalog-management": {
+      "name": "Katalogverwaltung",
+      "short": "Halten Sie Ihren Katalog sauber, organisiert und auffindbar."
+    },
+    "catalog-transfer": {
+      "name": "Katalogtransfer",
+      "short": "Verlagern Sie Ihren Katalog zu Ocean Media, ohne die Kontrolle zu verlieren."
+    },
+    "marketing-playlisting": {
+      "name": "Marketing & Playlisting",
+      "short": "Genre-fokussierte Kampagnen und Vorbereitung von Playlist-Pitches."
+    },
+    "royalty-reporting": {
+      "name": "Tantiemen-Reporting",
+      "short": "Transparente Berichte und Einblicke in die Katalogleistung."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Unabhängiges Musiklabel",
+      "title": "Die nächste Generation der Musik gestalten.",
+      "subtitle": "Ein unabhängiges Musiklabel, das langfristige kreative Partnerschaften mit Künstlern, Produzenten und Rechteinhabern aufbaut."
+    },
+    "rosterMosaic": {
+      "label": "Unser Roster",
+      "title": "Die Künstler, Produzenten & Labels, mit denen wir arbeiten",
+      "text": "Wir bauen langfristige kreative Partnerschaften mit einer vielfältigen Gemeinschaft aus Künstlern, Produzenten, Labels und Rechteinhabern über Genres und Länder hinweg auf.",
+      "brand": "Musiklabel"
+    },
+    "expertise": {
+      "eyebrow": "Was wir tun",
+      "title": "Unsere Expertise",
+      "text1": "Ocean Media unterstützt die Musikschaffenden und Rechteinhaber der Welt in jeder Phase ihres Weges — Vertrieb, Rechteverwaltung, Katalogstrategie und Publikumswachstum unter einem Dach.",
+      "text2": "Diese kombinierten Kompetenzbereiche helfen Künstlern, Labels und Katalogen, in einer sich ständig wandelnden globalen Musiklandschaft langfristigen Wert aufzubauen."
+    },
+    "servicesOverview": {
+      "eyebrow": "Services",
+      "title": "Label-Services für Künstler, Kataloge & kreative Teams.",
+      "text": "Von Release-Strategie und kreativer Leitung bis hin zu Katalogwachstum und Markenpartnerschaften — alles, was ein unabhängiges Label braucht, damit Musik weiter reist.",
+      "cta": "Alle Services ansehen"
+    },
+    "whoweare": {
+      "eyebrow": "Wer wir sind",
+      "title": "Ein unabhängiges Label für die nächste Generation.",
+      "text1": "Wir sind ein Musiklabel und ein kreatives Unternehmen, das mit Künstlern, Produzenten und Katalogeigentümern über Genres hinweg arbeitet.",
+      "text2": "Unser Fokus liegt darauf, durch Releases, Storytelling, Promotion und eine global ausgerichtete Kreativstrategie langfristigen Wert zu schaffen."
+    },
+    "workWith": {
+      "title": "Mit wem wir arbeiten",
+      "intro": "Wir bauen langfristige kreative Partnerschaften im gesamten Musik-Ökosystem auf — von Künstlern und Produzenten bis zu Labels und Rechteinhabern.",
+      "items": [
+        {
+          "label": "Künstler",
+          "text": "Wir unterstützen Künstler mit Release-Strategie, kreativer Leitung und langfristigem Karrierewachstum."
+        },
+        {
+          "label": "Produzenten",
+          "text": "Wir arbeiten mit Produzenten, um Kataloge, Kollaborationen und neue kreative Möglichkeiten aufzubauen."
+        },
+        {
+          "label": "Labels",
+          "text": "Wir kooperieren mit unabhängigen Labels, um ihre Kataloge zu erweitern und ihre Marktpräsenz zu stärken."
+        },
+        {
+          "label": "Rechteinhaber",
+          "text": "Wir helfen Rechteinhabern, langfristigen Wert aus Musikkatalogen und Verlagsrechten zu erschließen."
+        }
+      ]
+    },
+    "globalOffices": {
+      "eyebrow": "Standort",
+      "worldwide": "Weltweit",
+      "globalServices": "Globale Services",
+      "hint": "Zum Drehen ziehen · Marker ansteuern · für Details klicken",
+      "selectPrompt": "Wähle einen Standort auf dem Globus, um Bürodetails zu sehen.",
+      "types": {
+        "headOffice": "Hauptsitz",
+        "partnerOffice": "Partnerbüro",
+        "businessNetwork": "Business-Netzwerk",
+        "creativeNetwork": "Kreativnetzwerk",
+        "musicNetwork": "Musiknetzwerk",
+        "regionalHub": "Regionaler Hub"
+      },
+      "offices": {
+        "istanbul": {
+          "country": "Türkei",
+          "description": "Strategisches Management und regionale Abläufe."
+        },
+        "london": {
+          "country": "Vereinigtes Königreich",
+          "description": "Europäische Partnerschaften und Geschäftsentwicklung."
+        },
+        "newYork": {
+          "country": "Vereinigte Staaten",
+          "description": "Internationale Label- und Medienbeziehungen."
+        },
+        "berlin": {
+          "country": "Deutschland",
+          "description": "Europäische Kreativ- und Katalogpartnerschaften."
+        },
+        "paris": {
+          "country": "Frankreich",
+          "description": "Frankophoner Markt und Sync-Lizenzierung."
+        },
+        "saoPaulo": {
+          "country": "Brasilien",
+          "description": "Brasilianische Funk- und Electronic-Verbindungen."
+        },
+        "tokyo": {
+          "country": "Japan",
+          "description": "APAC-Vertrieb und Katalogentwicklung."
+        },
+        "dubai": {
+          "country": "Vereinigte Arabische Emirate",
+          "description": "MENA-Partnerschaften und Live-Events."
+        },
+        "mumbai": {
+          "country": "Indien",
+          "description": "Südasiatischer Katalog und Filmmusik."
+        }
+      }
+    },
+    "news": {
+      "eyebrow": "Newsroom",
+      "title": "Unsere neuesten News",
+      "seeAll": "Alle Artikel ansehen",
+      "items": [
+        {
+          "category": "Neuzugang",
+          "date": "Jun 2026",
+          "readingTime": "3 Min. Lesezeit",
+          "title": "Ocean Media nimmt drei neue Künstler ins Roster auf",
+          "excerpt": "Unser wachsendes Roster begrüßt neue Stimmen aus Phonk, Indie und Electronic, während das Label seine kreative Familie erweitert."
+        },
+        {
+          "category": "Katalog",
+          "date": "Mai 2026",
+          "readingTime": "5 Min. Lesezeit",
+          "title": "Katalog-Highlights: Die Releases, die 2026 prägen",
+          "excerpt": "Ein Blick auf die herausragenden Releases und Kampagnen, die unseren Katalog und die Dynamik unserer Künstler in diesem Jahr prägen."
+        },
+        {
+          "category": "Künstlergeschichte",
+          "date": "Apr 2026",
+          "readingTime": "4 Min. Lesezeit",
+          "title": "Hinter dem Release: Die Geschichte eines Künstlers aufbauen",
+          "excerpt": "Wie kreative Leitung, Promotion und langfristige Strategie hinter einem Ocean-Media-Release zusammenkommen."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "roster": "Roster",
+    "catalog": "Catálogo",
+    "workWith": "Com quem trabalhamos",
+    "whoWeAre": "Quem somos",
+    "news": "Notícias"
+  },
+  "common": {
+    "search": "Pesquisar",
+    "noResults": "Sem resultados",
+    "formError": "Ocorreu um problema e a sua mensagem não foi enviada. Tente novamente ou envie-nos um email diretamente.",
+    "sending": "A enviar…",
+    "errorTitle": "Ocorreu um problema",
+    "errorText": "Não foi possível apresentar esta página. Tente recarregá-la.",
+    "reload": "Recarregar página"
+  },
+  "apply": {
+    "form": {
+      "invalidEmail": "Introduza um endereço de email válido"
+    }
+  },
+  "cta": {
+    "findOutMore": "Saber mais",
+    "readArticle": "Ler artigo"
+  },
+  "footer": {
+    "rosterCol": "Roster",
+    "newsroomCol": "Sala de imprensa",
+    "socialCol": "Social",
+    "connectCol": "Contacto",
+    "brandsCol": "As nossas marcas"
+  },
+  "svc": {
+    "music-distribution": {
+      "name": "Distribuição Musical",
+      "short": "Leve a sua música às principais plataformas digitais do mundo."
+    },
+    "label-services": {
+      "name": "Serviços para Editoras",
+      "short": "Apoio operacional para editoras que gerem vários artistas."
+    },
+    "artist-development": {
+      "name": "Desenvolvimento de Artistas",
+      "short": "Estratégia de longo prazo para construir uma carreira artística."
+    },
+    "rights-management": {
+      "name": "Gestão de Direitos",
+      "short": "Proteja a propriedade e esclareça os direitos do seu catálogo."
+    },
+    "youtube-content-id": {
+      "name": "YouTube Content ID",
+      "short": "Registe ativos e faça a gestão de reivindicações nas plataformas de vídeo."
+    },
+    "catalog-management": {
+      "name": "Gestão de Catálogo",
+      "short": "Mantenha o seu catálogo limpo, organizado e fácil de encontrar."
+    },
+    "catalog-transfer": {
+      "name": "Transferência de Catálogo",
+      "short": "Mova o seu catálogo para a Ocean Media sem perder o controlo."
+    },
+    "marketing-playlisting": {
+      "name": "Marketing & Playlists",
+      "short": "Campanhas focadas no género e preparação de pitches de playlists."
+    },
+    "royalty-reporting": {
+      "name": "Relatórios de Royalties",
+      "short": "Relatórios transparentes e análise do desempenho do catálogo."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Editora de música independente",
+      "title": "A moldar a próxima geração da música.",
+      "subtitle": "Uma editora de música independente que constrói parcerias criativas de longo prazo com artistas, produtores e titulares de direitos."
+    },
+    "rosterMosaic": {
+      "label": "O nosso roster",
+      "title": "Os artistas, produtores e editoras com quem trabalhamos",
+      "text": "Construímos parcerias criativas de longo prazo com uma comunidade diversa de artistas, produtores, editoras e titulares de direitos, em todos os géneros e territórios.",
+      "brand": "Editora de música"
+    },
+    "expertise": {
+      "eyebrow": "O que fazemos",
+      "title": "A nossa especialidade",
+      "text1": "A Ocean Media apoia os criadores de música e os titulares de direitos de todo o mundo em cada etapa do seu percurso — distribuição, gestão de direitos, estratégia de catálogo e crescimento de audiência sob o mesmo teto.",
+      "text2": "Estas áreas de especialização combinadas ajudam artistas, editoras e catálogos a construir valor de longo prazo num panorama musical global em constante evolução."
+    },
+    "servicesOverview": {
+      "eyebrow": "Serviços",
+      "title": "Serviços de editora para artistas, catálogos e equipas criativas.",
+      "text": "Da estratégia de lançamento à direção criativa, até ao crescimento do catálogo e às parcerias com marcas — tudo o que uma editora independente precisa para levar a música mais longe.",
+      "cta": "Ver todos os serviços"
+    },
+    "whoweare": {
+      "eyebrow": "Quem somos",
+      "title": "Uma editora independente criada para a próxima geração.",
+      "text1": "Somos uma editora de música e uma empresa criativa que trabalha com artistas, produtores e proprietários de catálogos de todos os géneros.",
+      "text2": "O nosso foco é construir valor de longo prazo através de lançamentos, storytelling, promoção e uma estratégia criativa virada para o mundo."
+    },
+    "workWith": {
+      "title": "Com quem trabalhamos",
+      "intro": "Construímos parcerias criativas de longo prazo em todo o ecossistema musical — de artistas e produtores a editoras e titulares de direitos.",
+      "items": [
+        {
+          "label": "Artistas",
+          "text": "Apoiamos os artistas com estratégia de lançamento, direção criativa e crescimento de carreira de longo prazo."
+        },
+        {
+          "label": "Produtores",
+          "text": "Trabalhamos com produtores para construir catálogos, colaborações e novas oportunidades criativas."
+        },
+        {
+          "label": "Editoras",
+          "text": "Estabelecemos parcerias com editoras independentes para expandir os seus catálogos e reforçar a sua presença no mercado."
+        },
+        {
+          "label": "Titulares de direitos",
+          "text": "Ajudamos os titulares de direitos a desbloquear valor de longo prazo de catálogos musicais e ativos editoriais."
+        }
+      ]
+    },
+    "globalOffices": {
+      "eyebrow": "Localização",
+      "worldwide": "Mundial",
+      "globalServices": "Serviços globais",
+      "hint": "Arraste para girar · passe sobre o marcador · clique para detalhes",
+      "selectPrompt": "Selecione uma localização no globo para ver os detalhes do escritório.",
+      "types": {
+        "headOffice": "Sede",
+        "partnerOffice": "Escritório parceiro",
+        "businessNetwork": "Rede de negócios",
+        "creativeNetwork": "Rede criativa",
+        "musicNetwork": "Rede musical",
+        "regionalHub": "Hub regional"
+      },
+      "offices": {
+        "istanbul": {
+          "country": "Turquia",
+          "description": "Gestão estratégica e operações regionais."
+        },
+        "london": {
+          "country": "Reino Unido",
+          "description": "Parcerias europeias e desenvolvimento de negócios."
+        },
+        "newYork": {
+          "country": "Estados Unidos",
+          "description": "Relações internacionais com editoras e media."
+        },
+        "berlin": {
+          "country": "Alemanha",
+          "description": "Parcerias criativas e de catálogo na Europa."
+        },
+        "paris": {
+          "country": "França",
+          "description": "Mercado francófono e licenciamento de sincronização."
+        },
+        "saoPaulo": {
+          "country": "Brasil",
+          "description": "Conexões de funk brasileiro e música eletrónica."
+        },
+        "tokyo": {
+          "country": "Japão",
+          "description": "Distribuição APAC e desenvolvimento de catálogo."
+        },
+        "dubai": {
+          "country": "Emirados Árabes Unidos",
+          "description": "Parcerias MENA e eventos ao vivo."
+        },
+        "mumbai": {
+          "country": "Índia",
+          "description": "Catálogo do Sul da Ásia e música de cinema."
+        }
+      }
+    },
+    "news": {
+      "eyebrow": "Sala de imprensa",
+      "title": "As nossas últimas notícias",
+      "seeAll": "Ver todos os artigos",
+      "items": [
+        {
+          "category": "Nova contratação",
+          "date": "Jun 2026",
+          "readingTime": "3 min de leitura",
+          "title": "A Ocean Media assina três novos artistas para o roster",
+          "excerpt": "O nosso roster em crescimento dá as boas-vindas a novas vozes de phonk, indie e eletrónica à medida que a editora expande a sua família criativa."
+        },
+        {
+          "category": "Catálogo",
+          "date": "Mai 2026",
+          "readingTime": "5 min de leitura",
+          "title": "Destaques do catálogo: os lançamentos que definem 2026",
+          "excerpt": "Um olhar sobre os lançamentos e campanhas em destaque que moldam o nosso catálogo e o impulso dos nossos artistas este ano."
+        },
+        {
+          "category": "História de artista",
+          "date": "Abr 2026",
+          "readingTime": "4 min de leitura",
+          "title": "Por trás do lançamento: construir a história de um artista",
+          "excerpt": "Como a direção criativa, a promoção e a estratégia de longo prazo se juntam por trás de um lançamento da Ocean Media."
+        }
+      ]
+    }
+  }
+}

@@ -54,14 +54,17 @@ function Generated({ seed, title, artist, variant, alt }) {
   )
 }
 
-export default function CoverArt({ src, alt, seed = '#0ea5e9-#1e3a8a', title = '', artist = '', variant = 'release' }) {
+// `priority` = above-the-fold image (e.g. first hero slide): load it eagerly
+// instead of lazily so it doesn't delay the largest paint.
+export default function CoverArt({ src, alt, seed = '#0ea5e9-#1e3a8a', title = '', artist = '', variant = 'release', priority = false }) {
   const [failed, setFailed] = useState(false)
   if (src && !failed) {
     return (
       <img
         src={src}
         alt={alt || title}
-        loading="lazy"
+        loading={priority ? 'eager' : 'lazy'}
+        fetchpriority={priority ? 'high' : undefined}
         decoding="async"
         onError={() => setFailed(true)}
       />
